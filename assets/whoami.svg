@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 176" width="840" height="176" role="img" aria-labelledby="title">
+  <title id="title">bielllg — Ciência de Dados</title>
+  <rect x="1" y="1" width="838" height="174" rx="14" fill="#0b1420" stroke="#28415a"/>
+  <path d="M31 151H809M394 33V127" stroke="#228fca" fill="none"/>
+  <g font-family="monospace">
+    <text x="32" y="49" fill="#55c8ff" font-size="17">&gt; whoami</text>
+    <text x="30" y="111" fill="#f4f8fc" font-size="60" font-weight="bold">bielllg<tspan fill="#55c8ff">_</tspan></text>
+    <g fill="#d3e5f3" font-size="15">
+      <text x="420" y="51">[+] Estudante de Dados</text>
+      <text x="420" y="75">[+] Análise e Ciência de Dados</text>
+      <text x="420" y="99">[+] Projetos de análise e BI</text>
+      <text x="420" y="123">[+] Aprendizado contínuo</text>
+    </g>
+  </g>
+  <path d="M743 127v-18h12v18zm20 0V94h12v33zm20 0V77h12v50zm20 0V55h12v72z" fill="#168acf" opacity=".38"/>
+</svg>
