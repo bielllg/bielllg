@@ -508,7 +508,7 @@
   <animate attributeName="fill" values="#49dfff;#49dfff;#f5faff;#f5faff;#49dfff;#49dfff" keyTimes="0;0.055;0.12;0.65;0.72;1" dur="8s" begin="-6.238s" repeatCount="indefinite"/>
 </rect>
 <rect x="412" y="121" width="23" height="6" fill="#36c6ff"/>
-<text x="477" y="54" fill="#f1f7ff" font-size="21" font-weight="700" text-anchor="start">An&#195;&#161;lise e Ci&#195;&#170;ncia de Dados</text>
+<text x="477" y="54" fill="#f1f7ff" font-size="21" font-weight="700" text-anchor="start">An&#225;lise e Ci&#234;ncia de Dados</text>
 <text x="477" y="88" fill="#abc0d6" font-size="17" font-weight="400" text-anchor="start">Estudo BI, SQL e Python.</text>
 <text x="477" y="115" fill="#abc0d6" font-size="16" font-weight="400" text-anchor="start">Exploro pagamentos, mobilidade</text>
 <text x="477" y="136" fill="#abc0d6" font-size="16" font-weight="400" text-anchor="start">urbana e futebol.</text>
