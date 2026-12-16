@@ -12,13 +12,13 @@
 
 ## GitHub Analytics
 
-![Evolução mensal, dedicação por linguagem, prioridades de ferramentas e cursos do Google na Coursera e da Udemy.](assets/analytics-estudos.svg)
+![Evolução mensal, dedicação por linguagem, nível de uso das ferramentas e cursos do Google na Coursera e da Udemy.](assets/analytics-uso.svg)
 
 ![Projetos — 122 ideias por área e categoria. Análise de Dados 38, BI 17, Ciência de Dados 26, Machine Learning 23, IA 12 e MLOps 6.](assets/projetos-por-area.svg)
 
 ## Tecnologias e ferramentas de estudo
 
-![Power BI, Claude, SQL, Pandas, Excel, GitHub, NumPy, Python, DAX, ChatGPT, Power Query, Estatística, Scikit-learn](assets/estudos.svg)
+![Excel, Python, Power BI, PostgreSQL, Claude, Pandas, SQL, Jupyter, Power Query, GitHub, NumPy, DAX, ChatGPT, Estatística, Scikit-learn](assets/ferramentas.svg)
 
 ## Jornada em dados
 

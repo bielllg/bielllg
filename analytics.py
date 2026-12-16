@@ -92,15 +92,16 @@ def logo(name, x, y, size):
     add(f'<svg x="{x}" y="{y}" width="{size}" height="{size}" {content}')
 
 box(1,226,452,360)
-label(18,256,"Prioridade por ferramenta",18,weight=700)
+label(18,256,"Nível de uso",18,weight=700)
 tools = [
-    ("Excel", 100, 194, 278),
-    ("Power BI", 95, 326, 343),
-    ("PostgreSQL", 90, 326, 456),
-    ("Power Query", 80, 172, 539),
-    ("Jupyter Notebook", 65, 14, 480),
+    ("Excel", 90, 194, 281),
+    ("Python", 65, 326, 343),
+    ("PostgreSQL", 85, 326, 456),
+    ("Power Query", 75, 172, 539),
+    ("Power BI", 90, 40, 456),
     ("Git", 50, 51, 343),
 ]
+
 def vertex(index, fraction):
     angle = index * pi / 3
     return round(227 + 96*fraction*sin(angle), 2), round(403 - 96*fraction*cos(angle), 2)
@@ -111,12 +112,12 @@ def polygon(values):
 for level in range(1,6):
     ring = polygon([level / 5] * 6)
     add(f'<polygon points="{ring}" fill="none" stroke="#38516d"/>')
-for i,(name,priority,x,y) in enumerate(tools):
+for i,(name,usage,x,y) in enumerate(tools):
     vx,vy = vertex(i,1)
     add(f'<path d="M227 403L{vx} {vy}" stroke="#57708d"/>')
     logo(name.lower().replace(" ","-"),x,y-17,21)
     label(x+26,y,name,13,weight=700)
-    label(x+26,y+19,f"{priority}%",15,"#36f5da",weight=700)
+    label(x+26,y+19,f"{usage}%",15,"#36f5da",weight=700)
 shape = polygon([tool[1]/100 for tool in tools])
 add('<g transform="translate(227 403)"><g>')
 add('<animateTransform attributeName="transform" type="scale" values=".05;1;1;.05" keyTimes="0;.3;.94;1" dur="9s" repeatCount="indefinite"/>')
@@ -163,6 +164,4 @@ for index, (title, provider) in enumerate(courses):
 add("</svg>")
 result = "\n".join(parts)
 ElementTree.fromstring(result)
-Path("assets/analytics-estudos.svg").write_text(result,encoding="utf8")
-
-
+Path("assets/analytics-uso.svg").write_text(result,encoding="utf8")
