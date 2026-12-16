@@ -1,12 +1,10 @@
-![bielllg — Estudante de Dados com foco em análise e ciência de dados](assets/whoami.svg)
+![Gabriel — Análise e Ciência de Dados. Estudo BI, SQL e Python.](assets/whoami.svg)
 
 ## Principais projetos
 
-| Projeto | O que você encontra |
-| --- | --- |
-| **[DataWork](https://github.com/bielllg?tab=repositories&q=datawork-)** | Projetos de análise de dados em empresas simuladas. |
-| **[UrbanFlow](https://github.com/bielllg/urbanflow)** | Plataforma de análise de mobilidade urbana de Belo Horizonte. |
-| **[ScoutVision](https://github.com/bielllg/scoutvision)** | Análise de futebol com StatsBomb Open Data. |
+<a href="https://github.com/bielllg/datawork-orbita-pay/tree/main/01-iniciante"><img width="32%" src="assets/datawork.svg" alt="DataWork · Órbita Pay — análise de pagamentos simulados no Excel, com 75% de aprovação."></a>
+<a href="https://github.com/bielllg/urbanflow"><img width="32%" src="assets/urbanflow.svg" alt="UrbanFlow — mobilidade urbana de Belo Horizonte, trânsito e ônibus em tempo real."></a>
+<a href="https://github.com/bielllg/scoutvision"><img width="32%" src="assets/campo.svg" alt="Campo 90 — comparação de jogadores e mapas da Copa do Mundo de 2022."></a>
 
 [Ver todos os repositórios →](https://github.com/bielllg?tab=repositories)
 
@@ -14,14 +12,12 @@
 
 ![Contribuições, linguagens, atividade semanal, horários dos commits e sequências](assets/analytics.svg)
 
-## Tecnologias
+## Tecnologias e ferramentas de estudo
 
-`Python` · `SQL` · `Excel` · `Power BI` · `Pandas` · `Jupyter` · `Git` · `Docker`
+![Excel, Power BI, MySQL, PostgreSQL, Python, Pandas, NumPy, Jupyter, Matplotlib, Scikit-learn, Git e Docker](assets/tools.svg)
 
-## Jornada em Dados
+## Jornada em dados
 
-- **Fundamentos de Dados, Excel e SQL** — concluídos
-- **Análise de Dados e BI** — em progresso
-- **Estatística e Python, Machine Learning e projetos avançados** — planejados
+![Fundamentos, Excel e SQL concluídos. Análise e BI em andamento. Próximas etapas — estatística e Python, machine learning e projetos integrados.](assets/journey.svg)
 
 > Dados contam histórias, e meu objetivo é aprender a contá-las cada vez melhor.

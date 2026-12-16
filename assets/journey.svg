@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="300" viewBox="0 0 920 300" font-family="Arial,sans-serif"><rect width="100%" height="100%" rx="10" fill="#0a111b"/>
+<path d="M36 27V271" stroke="#36516a" stroke-width="2"/>
+<circle cx="36" cy="30" r="10" stroke="#41d99c" stroke-width="2" fill="#0a111b"/>
+<path d="M31 30l4 4 6-8" stroke="#41d99c" stroke-width="2" fill="none"/>
+<text x="63" y="36" fill="#f1f7ff" font-size="18" font-weight="700" text-anchor="start">Fundamentos de dados</text>
+<text x="300" y="36" fill="#abc0d6" font-size="16" font-weight="400" text-anchor="start">Tipos de dados, qualidade e organização de tabelas</text>
+<text x="895" y="36" fill="#41d99c" font-size="16" font-weight="400" text-anchor="end">Concluído</text>
+<circle cx="36" cy="78" r="10" stroke="#41d99c" stroke-width="2" fill="#0a111b"/>
+<path d="M31 78l4 4 6-8" stroke="#41d99c" stroke-width="2" fill="none"/>
+<text x="63" y="84" fill="#f1f7ff" font-size="18" font-weight="700" text-anchor="start">Excel e SQL</text>
+<text x="300" y="84" fill="#abc0d6" font-size="16" font-weight="400" text-anchor="start">Filtros, agregações e consultas</text>
+<text x="895" y="84" fill="#41d99c" font-size="16" font-weight="400" text-anchor="end">Concluído</text>
+<circle cx="36" cy="126" r="10" stroke="#44c7ff" stroke-width="2" fill="#0a111b"/>
+<circle cx="36" cy="126" r="5" fill="#44c7ff"/>
+<text x="63" y="132" fill="#f1f7ff" font-size="18" font-weight="700" text-anchor="start">Análise e BI</text>
+<text x="300" y="132" fill="#abc0d6" font-size="16" font-weight="400" text-anchor="start">Indicadores e painéis no Power BI</text>
+<text x="895" y="132" fill="#44c7ff" font-size="16" font-weight="400" text-anchor="end">Em andamento</text>
+<circle cx="36" cy="174" r="10" stroke="#abc0d6" stroke-width="2" fill="#0a111b"/>
+<text x="63" y="180" fill="#f1f7ff" font-size="18" font-weight="700" text-anchor="start">Estatística e Python</text>
+<text x="300" y="180" fill="#abc0d6" font-size="16" font-weight="400" text-anchor="start">Distribuições, hipóteses e análise exploratória</text>
+<text x="895" y="180" fill="#abc0d6" font-size="16" font-weight="400" text-anchor="end">Planejado</text>
+<circle cx="36" cy="222" r="10" stroke="#abc0d6" stroke-width="2" fill="#0a111b"/>
+<text x="63" y="228" fill="#f1f7ff" font-size="18" font-weight="700" text-anchor="start">Machine learning</text>
+<text x="300" y="228" fill="#abc0d6" font-size="16" font-weight="400" text-anchor="start">Treino e avaliação de modelos</text>
+<text x="895" y="228" fill="#abc0d6" font-size="16" font-weight="400" text-anchor="end">Planejado</text>
+<circle cx="36" cy="270" r="10" stroke="#abc0d6" stroke-width="2" fill="#0a111b"/>
+<text x="63" y="276" fill="#f1f7ff" font-size="18" font-weight="700" text-anchor="start">Projetos integrados</text>
+<text x="300" y="276" fill="#abc0d6" font-size="16" font-weight="400" text-anchor="start">Da coleta de dados à apresentação dos resultados</text>
+<text x="895" y="276" fill="#abc0d6" font-size="16" font-weight="400" text-anchor="end">Planejado</text>
+</svg>
