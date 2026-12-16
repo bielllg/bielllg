@@ -6,9 +6,7 @@
 <a href="https://github.com/bielllg/urbanflow"><img width="32%" src="assets/transito.svg" alt="UrbanFlow — mobilidade urbana de Belo Horizonte, trânsito e ônibus em tempo real."></a>
 <a href="https://github.com/bielllg/scoutvision"><img width="32%" src="assets/passes.svg" alt="Campo 90 — comparação de jogadores e mapas da Copa do Mundo de 2022."></a>
 
-<img width="32%" src="assets/construcao-1.svg" alt="Projeto em construção">
-<img width="32%" src="assets/construcao-2.svg" alt="Projeto em construção">
-<img width="32%" src="assets/construcao-3.svg" alt="Projeto em construção">
+<p><img width="32%" src="assets/construcao-1.svg" alt="Projeto em construção"> <img width="32%" src="assets/construcao-2.svg" alt="Projeto em construção"> <img width="32%" src="assets/construcao-3.svg" alt="Projeto em construção"></p>
 
 [Ver todos os repositórios →](https://github.com/bielllg?tab=repositories)
 
