@@ -2,8 +2,8 @@ from pathlib import Path
 import json
 import subprocess
 from collections import Counter
-from datetime import date, datetime, timezone, timedelta
-from math import pi
+from datetime import date
+from math import pi, sin, cos
 from xml.etree import ElementTree
 
 def api(*args):
@@ -12,8 +12,7 @@ def api(*args):
 query = """query {
  user(login:"bielllg"){
   contributionsCollection {
-   totalCommitContributions
-   contributionCalendar { totalContributions weeks { contributionDays {date contributionCount} } }
+   contributionCalendar { weeks { contributionDays {date contributionCount} } }
   }
   repositories(first:100,privacy:PUBLIC,ownerAffiliations:OWNER,isFork:false,orderBy:{field:PUSHED_AT,direction:DESC}){
    totalCount nodes { languages(first:50,orderBy:{field:SIZE,direction:DESC}){edges{size node{name}}} }
@@ -27,28 +26,14 @@ for repo in repos["nodes"]:
     for edge in repo["languages"]["edges"]:
         languages[edge["node"]["name"]] += edge["size"]
 
-hours = Counter()
-commits = api("search/commits?q=author:bielllg+is:public&sort=author-date&order=desc&per_page=100")["items"]
-for item in commits:
-    local = datetime.fromisoformat(item["commit"]["author"]["date"]).astimezone(timezone(timedelta(hours=-3)))
-    hours[local.weekday(), local.hour] += 1
+calendar = user["contributionsCollection"]["contributionCalendar"]
+months = Counter()
+for week in calendar["weeks"]:
+    for day in week["contributionDays"]:
+        month = date.fromisoformat(day["date"]).strftime("%Y-%m")
+        months[month] += day["contributionCount"]
 
-collection = user["contributionsCollection"]
-calendar = collection["contributionCalendar"]
-days = [day for week in calendar["weeks"] for day in week["contributionDays"]]
-months, weekdays = Counter(), Counter()
-run = longest = current = 0
-for day in days:
-    count = day["contributionCount"]
-    stamp = date.fromisoformat(day["date"])
-    months[stamp.strftime("%Y-%m")] += count
-    weekdays[stamp.weekday()] += count
-    run = run + 1 if count else 0
-    longest = max(longest, run)
-    if count or day != days[-1]:
-        current = run
-
-parts = ['<svg xmlns="http://www.w3.org/2000/svg" width="920" height="756" viewBox="0 0 920 756" font-family="Arial,sans-serif">']
+parts = ['<svg xmlns="http://www.w3.org/2000/svg" width="920" height="588" viewBox="0 0 920 588" font-family="Arial,sans-serif">']
 add = parts.append
 
 def box(x,y,w,h,fill="#0c121a",stroke="#354250",radius=10):
@@ -60,7 +45,7 @@ def label(x,y,value,size=15,color="#eef5ff",anchor="start",weight=400):
 blue = "#27aeff"
 muted = "#afc4da"
 add('<defs><linearGradient id="area" x2="0" y2="1"><stop stop-color="#128afa" stop-opacity=".65"/><stop offset="1" stop-color="#128afa" stop-opacity=".03"/></linearGradient></defs>')
-for x,y,title in [(1,1,"Evolução das contribuições"),(467,1,"Linguagens por volume de código"),(1,226,"Atividade por dia da semana"),(467,226,"Horários dos commits públicos")]:
+for x,y,title in [(1,1,"Evolução das contribuições"),(467,1,"Linguagens por volume de código")]:
     box(x,y,452,212)
     label(x+17,y+29,title,18,weight=700)
 
@@ -106,47 +91,83 @@ for i,(name,n) in enumerate(groups):
 label(563,121,len(languages),26,anchor="middle",weight=700)
 label(563,141,"linguagens",13,muted,"middle")
 
-for i,name in enumerate("Seg Ter Qua Qui Sex Sáb Dom".split()):
-    x = 44+60*i
-    height = 111*weekdays[i]/max(1,max(weekdays.values()))
-    bar_color = "#369df6" if i < 5 else "#36cf90"
-    start = .02 + i * .024
-    times = f"0;{start};{start + .18};.94;1"
-    add(f'<rect x="{x-18}" y="{399-height}" width="36" height="{height}" rx="3" fill="{bar_color}">')
-    for attribute, low, high in [("y",399,399-height), ("height",0,height)]:
-        add(f'<animate attributeName="{attribute}" values="{low};{low};{high};{high};{low}" keyTimes="{times}" dur="9s" repeatCount="indefinite"/>')
-    add("</rect>")
-    label(x,391-height,weekdays[i],15,anchor="middle")
-    label(x,421,name,14,muted,"middle")
-    label(485,282+i*17,name,13,muted)
-    for hour in range(24):
-        value = hours[i,hour]
-        intensity = round(4*(value/max(1,max(hours.values(),default=0)))**0.5)
-        color = ["#142436","#144b77","#067dc6","#1eabff","#72deff"][intensity]
-        box(525+hour*15.5,271+i*17,13,14,color,"none",2)
-for h in range(0,24,4):
-    label(525+h*15.5,405,f"{h:02}h",13,muted)
-label(485,427,f"{len(commits)} commits mais recentes · Brasília",13,muted)
-box(1,452,918,167)
-label(20,484,f'{calendar["totalContributions"]} contribuições · últimos 12 meses',18,weight=700)
-label(899,484,stamp.strftime("%d/%m/%Y"),14,muted,"end")
-for i,week in enumerate(calendar["weeks"]):
-    for day in week["contributionDays"]:
-        row = (date.fromisoformat(day["date"]).weekday()+1)%7
-        color = ["#172330","#08472b","#09743e","#22ad5b","#5aea85"][min(4,day["contributionCount"])]
-        box(21+i*16.4,500+row*15,13.5,12,color,"none",2)
-def duration(days):
-    return "1 dia" if days == 1 else f"{days} dias"
+# Radar ilustrativo com os ícones locais usados no perfil.
+box(1,226,452,360)
+label(18,256,"Radar de ferramentas",18,weight=700)
+tools = [
+    ("Excel", 0, .86, 198, 280),
+    ("Jupyter", 7, .65, 335, 341),
+    ("Git", 10, .83, 335, 465),
+    ("Power BI", 1, .78, 182, 527),
+    ("PostgreSQL", 3, .62, 13, 465),
+    ("Docker", 11, .47, 41, 341),
+]
+icons = [line for line in Path("assets/logos.svg").read_text(encoding="utf8").splitlines()
+         if line.startswith("<svg x=")]
 
-stats = [(collection["totalCommitContributions"],"Commits"),(repos["totalCount"],"Repos próprios"),(len(languages),"Linguagens"),(duration(current),"Sequência atual"),(duration(longest),"Maior sequência")]
-for i,(value,title) in enumerate(stats):
-    x = 1+i*186
-    box(x,633,174,79)
-    label(x+87,665,value,23,blue,"middle",700)
-    label(x+87,691,title,15,anchor="middle")
-label(460,741,"Código de repositórios públicos próprios · Sequências dos últimos 12 meses",15,muted,"middle")
+def vertex(index, fraction):
+    angle = index * pi / 3
+    return round(227 + 108*fraction*sin(angle), 2), round(403 - 108*fraction*cos(angle), 2)
+
+def polygon(values):
+    return " ".join(f"{x},{y}" for x,y in (vertex(i,v) for i,v in enumerate(values)))
+
+for level in range(1,6):
+    ring = polygon([level / 5] * 6)
+    add(f'<polygon points="{ring}" fill="none" stroke="#38516d"/>')
+for i,(name,icon,score,x,y) in enumerate(tools):
+    vx,vy = vertex(i,1)
+    add(f'<path d="M227 403L{vx} {vy}" stroke="#57708d"/>')
+    add(f'<svg x="{x}" y="{y-18}" width="23" height="23" viewBox="'+icons[icon].split('viewBox="',1)[1])
+    label(x+28,y,name,14,weight=700)
+shape = polygon([tool[2] for tool in tools])
+add('<g transform="translate(227 403)"><g>')
+add('<animateTransform attributeName="transform" type="scale" values=".05;1;1;.05" keyTimes="0;.3;.94;1" dur="9s" repeatCount="indefinite"/>')
+add('<g transform="translate(-227 -403)">')
+add(f'<polygon points="{shape}" fill="#00d6b3" fill-opacity=".28" stroke="#1bead0" stroke-width="3"/>')
+for i,tool in enumerate(tools):
+    x,y = vertex(i,tool[2])
+    add(f'<circle cx="{x}" cy="{y}" r="5" fill="#36f5da"/>')
+add('</g></g></g>')
+label(227,565,"Valores ilustrativos",14,muted,"middle")
+
+# Os projetos são classificados pela área principal e pela natureza da entrega.
+box(467,226,452,360)
+label(484,256,"Distribuição do portfólio",18,weight=700)
+label(484,280,"Áreas de dados",14,muted,weight=700)
+label(901,280,"1 ponto por projeto",13,muted,"end")
+categories = [
+    ("Grandes projetos", "#409cff"),
+    ("Pesquisas e investigações estatísticas", "#32dece"),
+    ("Experimentos científicos e computacionais", "#bc93ff"),
+    ("Estudos e demonstrações de conceitos", "#ffbe55"),
+]
+areas = {
+    "Análise de Dados": [("DataWork", 3), ("Campo 90", 0)],
+    "Business Intelligence (BI)": [("UrbanFlow", 0)],
+    "Ciência de Dados": [],
+    "Machine Learning": [],
+    "Inteligência Artificial (IA)": [],
+    "MLOps": [],
+}
+for row,(area,projects) in enumerate(areas.items()):
+    y = 303 + row*25
+    label(484,y,area,14)
+    add(f'<path d="M654 {y-5}h248" stroke="#243546" stroke-dasharray="3 4"/>')
+    for col,(project,category) in enumerate(projects):
+        x = 667 + col*117
+        color = categories[category][1]
+        box(x-8,y-18,111,24,"#0c121a","none")
+        add(f'<circle cx="{x}" cy="{y-5}" r="5.5" fill="{color}"/>')
+        label(x+12,y,project,14)
+label(484,457,"Categorias de projetos",14,muted,weight=700)
+for i,(category,color) in enumerate(categories):
+    y = 483 + i*26
+    add(f'<circle cx="490" cy="{y-5}" r="5" fill="{color}"/>')
+    label(505,y,category,14)
+
 add("</svg>")
 result = "\n".join(parts)
 ElementTree.fromstring(result)
-Path("assets/activity.svg").write_text(result,encoding="utf8")
+Path("assets/portfolio.svg").write_text(result,encoding="utf8")
 

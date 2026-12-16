@@ -6,11 +6,15 @@
 <a href="https://github.com/bielllg/urbanflow"><img width="32%" src="assets/transito.svg" alt="UrbanFlow — mobilidade urbana de Belo Horizonte, trânsito e ônibus em tempo real."></a>
 <a href="https://github.com/bielllg/scoutvision"><img width="32%" src="assets/passes.svg" alt="Campo 90 — comparação de jogadores e mapas da Copa do Mundo de 2022."></a>
 
+<img width="32%" src="assets/construcao-1.svg" alt="Projeto em construção">
+<img width="32%" src="assets/construcao-2.svg" alt="Projeto em construção">
+<img width="32%" src="assets/construcao-3.svg" alt="Projeto em construção">
+
 [Ver todos os repositórios →](https://github.com/bielllg?tab=repositories)
 
 ## GitHub Analytics
 
-![Contribuições, linguagens, atividade semanal, horários dos commits e sequências](assets/activity.svg)
+![Evolução das contribuições, linguagens, radar ilustrativo de ferramentas e distribuição dos três projetos por área e categoria](assets/portfolio.svg)
 
 ## Tecnologias e ferramentas de estudo
 
