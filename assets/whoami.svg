@@ -1,16 +1,63 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 176" width="840" height="176" role="img" aria-labelledby="title">
-  <title id="title">bielllg — Ciência de Dados</title>
-  <rect x="1" y="1" width="838" height="174" rx="14" fill="#0b1420" stroke="#28415a"/>
-  <path d="M31 151H809M394 33V127" stroke="#228fca" fill="none"/>
-  <g font-family="monospace">
-    <text x="32" y="49" fill="#55c8ff" font-size="17">&gt; whoami</text>
-    <text x="30" y="111" fill="#f4f8fc" font-size="60" font-weight="bold">bielllg<tspan fill="#55c8ff">_</tspan></text>
-    <g fill="#d3e5f3" font-size="15">
-      <text x="420" y="51">[+] Estudante de Dados</text>
-      <text x="420" y="75">[+] Análise e Ciência de Dados</text>
-      <text x="420" y="99">[+] Projetos de análise e BI</text>
-      <text x="420" y="123">[+] Aprendizado contínuo</text>
-    </g>
-  </g>
-  <path d="M743 127v-18h12v18zm20 0V94h12v33zm20 0V77h12v50zm20 0V55h12v72z" fill="#168acf" opacity=".38"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="164" viewBox="0 0 920 164">
+<defs><pattern id="pixel" width="5" height="5" patternUnits="userSpaceOnUse"><rect width="5" height="5" fill="#fafcff"/><path d="M0 0H5V5" fill="none" stroke="#cfd9e3" stroke-width=".55"/></pattern></defs>
+<style>
+@keyframes reveal{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:no-preference){
+.letter{animation:reveal .22s ease-out backwards}
+.cursor{animation:blink 1s steps(1) infinite}
+}
+</style>
+<rect width="920" height="164" rx="10" fill="#080e16"/>
+<path d="M28 151H892M453 17V136" stroke="#149fef" stroke-width="1.5"/>
+<text x="25" y="38" font-family="monospace" font-size="21" font-weight="bold" fill="#21bcff">&gt; whoami</text>
+<path d="M145 31h60" stroke="#0e6798"/>
+<rect class="cursor" x="399" y="113" width="30" height="7" fill="#39bdfa"/>
+<path class="letter" style="animation-delay:0.0s" fill="url(#pixel)" d="M28 57h9v9h-9ZM37 57h9v9h-9ZM28 66h9v9h-9ZM37 66h9v9h-9ZM28 75h9v9h-9ZM37 75h9v9h-9ZM46 75h9v9h-9ZM55 75h9v9h-9ZM28 84h9v9h-9ZM37 84h9v9h-9ZM55 84h9v9h-9ZM64 84h9v9h-9ZM28 93h9v9h-9ZM37 93h9v9h-9ZM55 93h9v9h-9ZM64 93h9v9h-9ZM28 102h9v9h-9ZM37 102h9v9h-9ZM55 102h9v9h-9ZM64 102h9v9h-9ZM28 111h9v9h-9ZM37 111h9v9h-9ZM46 111h9v9h-9ZM55 111h9v9h-9Z"/>
+<path class="letter" style="animation-delay:0.14s" fill="url(#pixel)" d="M90 57h9v9h-9ZM99 57h9v9h-9ZM81 75h9v9h-9ZM90 75h9v9h-9ZM99 75h9v9h-9ZM90 84h9v9h-9ZM99 84h9v9h-9ZM90 93h9v9h-9ZM99 93h9v9h-9ZM90 102h9v9h-9ZM99 102h9v9h-9ZM81 111h9v9h-9ZM90 111h9v9h-9ZM99 111h9v9h-9ZM108 111h9v9h-9Z"/>
+<path class="letter" style="animation-delay:0.28s" fill="url(#pixel)" d="M143 75h9v9h-9ZM152 75h9v9h-9ZM161 75h9v9h-9ZM134 84h9v9h-9ZM143 84h9v9h-9ZM161 84h9v9h-9ZM170 84h9v9h-9ZM134 93h9v9h-9ZM143 93h9v9h-9ZM152 93h9v9h-9ZM161 93h9v9h-9ZM170 93h9v9h-9ZM134 102h9v9h-9ZM143 102h9v9h-9ZM143 111h9v9h-9ZM152 111h9v9h-9ZM161 111h9v9h-9ZM170 111h9v9h-9Z"/>
+<path class="letter" style="animation-delay:0.42000000000000004s" fill="url(#pixel)" d="M187 57h9v9h-9ZM196 57h9v9h-9ZM205 57h9v9h-9ZM196 66h9v9h-9ZM205 66h9v9h-9ZM196 75h9v9h-9ZM205 75h9v9h-9ZM196 84h9v9h-9ZM205 84h9v9h-9ZM196 93h9v9h-9ZM205 93h9v9h-9ZM196 102h9v9h-9ZM205 102h9v9h-9ZM187 111h9v9h-9ZM196 111h9v9h-9ZM205 111h9v9h-9ZM214 111h9v9h-9Z"/>
+<path class="letter" style="animation-delay:0.56s" fill="url(#pixel)" d="M240 57h9v9h-9ZM249 57h9v9h-9ZM258 57h9v9h-9ZM249 66h9v9h-9ZM258 66h9v9h-9ZM249 75h9v9h-9ZM258 75h9v9h-9ZM249 84h9v9h-9ZM258 84h9v9h-9ZM249 93h9v9h-9ZM258 93h9v9h-9ZM249 102h9v9h-9ZM258 102h9v9h-9ZM240 111h9v9h-9ZM249 111h9v9h-9ZM258 111h9v9h-9ZM267 111h9v9h-9Z"/>
+<path class="letter" style="animation-delay:0.7000000000000001s" fill="url(#pixel)" d="M293 57h9v9h-9ZM302 57h9v9h-9ZM311 57h9v9h-9ZM302 66h9v9h-9ZM311 66h9v9h-9ZM302 75h9v9h-9ZM311 75h9v9h-9ZM302 84h9v9h-9ZM311 84h9v9h-9ZM302 93h9v9h-9ZM311 93h9v9h-9ZM302 102h9v9h-9ZM311 102h9v9h-9ZM293 111h9v9h-9ZM302 111h9v9h-9ZM311 111h9v9h-9ZM320 111h9v9h-9Z"/>
+<path class="letter" style="animation-delay:0.8400000000000001s" fill="url(#pixel)" d="M355 75h9v9h-9ZM364 75h9v9h-9ZM373 75h9v9h-9ZM382 75h9v9h-9ZM346 84h9v9h-9ZM355 84h9v9h-9ZM373 84h9v9h-9ZM382 84h9v9h-9ZM346 93h9v9h-9ZM355 93h9v9h-9ZM373 93h9v9h-9ZM382 93h9v9h-9ZM355 102h9v9h-9ZM364 102h9v9h-9ZM373 102h9v9h-9ZM382 102h9v9h-9ZM373 111h9v9h-9ZM382 111h9v9h-9ZM346 120h9v9h-9ZM355 120h9v9h-9ZM364 120h9v9h-9ZM373 120h9v9h-9Z"/>
+<rect x="777" y="125" width="13" height="9" fill="#1071bb" opacity=".32"/>
+<rect x="793" y="125" width="13" height="9" fill="#1071bb" opacity=".32"/>
+<rect x="793" y="114" width="13" height="9" fill="#1071bb" opacity=".32"/>
+<rect x="793" y="103" width="13" height="9" fill="#1071bb" opacity=".32"/>
+<rect x="809" y="125" width="13" height="9" fill="#1071bb" opacity=".32"/>
+<rect x="809" y="114" width="13" height="9" fill="#1071bb" opacity=".32"/>
+<rect x="825" y="125" width="13" height="9" fill="#1071bb" opacity=".32"/>
+<rect x="825" y="114" width="13" height="9" fill="#1071bb" opacity=".32"/>
+<rect x="825" y="103" width="13" height="9" fill="#1071bb" opacity=".32"/>
+<rect x="825" y="92" width="13" height="9" fill="#1071bb" opacity=".32"/>
+<rect x="841" y="125" width="13" height="9" fill="#1071bb" opacity=".32"/>
+<rect x="841" y="114" width="13" height="9" fill="#1071bb" opacity=".32"/>
+<rect x="841" y="103" width="13" height="9" fill="#1071bb" opacity=".32"/>
+<rect x="841" y="92" width="13" height="9" fill="#1071bb" opacity=".32"/>
+<rect x="841" y="81" width="13" height="9" fill="#1071bb" opacity=".32"/>
+<rect x="841" y="70" width="13" height="9" fill="#1071bb" opacity=".32"/>
+<rect x="857" y="125" width="13" height="9" fill="#1071bb" opacity=".32"/>
+<rect x="857" y="114" width="13" height="9" fill="#1071bb" opacity=".32"/>
+<rect x="857" y="103" width="13" height="9" fill="#1071bb" opacity=".32"/>
+<rect x="857" y="92" width="13" height="9" fill="#1071bb" opacity=".32"/>
+<rect x="873" y="125" width="13" height="9" fill="#1071bb" opacity=".32"/>
+<rect x="873" y="114" width="13" height="9" fill="#1071bb" opacity=".32"/>
+<rect x="873" y="103" width="13" height="9" fill="#1071bb" opacity=".32"/>
+<rect x="873" y="92" width="13" height="9" fill="#1071bb" opacity=".32"/>
+<rect x="873" y="81" width="13" height="9" fill="#1071bb" opacity=".32"/>
+<rect x="873" y="70" width="13" height="9" fill="#1071bb" opacity=".32"/>
+<rect x="873" y="59" width="13" height="9" fill="#1071bb" opacity=".32"/>
+<rect x="889" y="125" width="13" height="9" fill="#1071bb" opacity=".32"/>
+<rect x="889" y="114" width="13" height="9" fill="#1071bb" opacity=".32"/>
+<rect x="889" y="103" width="13" height="9" fill="#1071bb" opacity=".32"/>
+<rect x="889" y="92" width="13" height="9" fill="#1071bb" opacity=".32"/>
+<rect x="889" y="81" width="13" height="9" fill="#1071bb" opacity=".32"/>
+<rect x="889" y="70" width="13" height="9" fill="#1071bb" opacity=".32"/>
+<rect x="889" y="59" width="13" height="9" fill="#1071bb" opacity=".32"/>
+<rect x="889" y="48" width="13" height="9" fill="#1071bb" opacity=".32"/>
+<rect x="889" y="37" width="13" height="9" fill="#1071bb" opacity=".32"/>
+<text x="475" y="42" fill="#e6f2ff" font-family="monospace" font-size="15">[+] Estudante de Dados</text>
+<text x="475" y="68" fill="#e6f2ff" font-family="monospace" font-size="15">[+] Análise e Ciência de Dados</text>
+<text x="475" y="94" fill="#e6f2ff" font-family="monospace" font-size="15">[+] Construindo projetos reais</text>
+<text x="475" y="120" fill="#e6f2ff" font-family="monospace" font-size="15">[+] Evoluindo constantemente</text>
 </svg>

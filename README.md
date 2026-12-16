@@ -1,8 +1,4 @@
-# &gt; whoami
-
 ![bielllg — Estudante de Dados com foco em análise e ciência de dados](assets/whoami.svg)
-
-Estudante de Dados no Brasil. Desenvolvo projetos de análise, BI e visualização para praticar o processo de transformar perguntas em resultados.
 
 ## Principais projetos
 
@@ -14,20 +10,18 @@ Estudante de Dados no Brasil. Desenvolvo projetos de análise, BI e visualizaç�
 
 [Ver todos os repositórios →](https://github.com/bielllg?tab=repositories)
 
+## GitHub Analytics
+
+![Contribuições, linguagens, atividade semanal, horários dos commits e sequências](assets/analytics.svg)
+
 ## Tecnologias
 
 `Python` · `SQL` · `Excel` · `Power BI` · `Pandas` · `Jupyter` · `Git` · `Docker`
 
 ## Jornada em Dados
 
-- **Fundamentos de Dados e Excel e SQL** — concluídos
+- **Fundamentos de Dados, Excel e SQL** — concluídos
 - **Análise de Dados e BI** — em progresso
 - **Estatística e Python, Machine Learning e projetos avançados** — planejados
-
-## GitHub Analytics
-
-![Contribuições nos últimos 12 meses, atividade por dia da semana e calendário de contribuições](assets/analytics.svg)
-
-Os gráficos mostram um retrato da atividade na data indicada. O calendário nativo do GitHub acompanha as atualizações do perfil.
 
 > Dados contam histórias, e meu objetivo é aprender a contá-las cada vez melhor.
