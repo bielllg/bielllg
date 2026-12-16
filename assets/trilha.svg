@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="220" viewBox="0 0 920 220" font-family="Arial,sans-serif"><style>
+@media (prefers-color-scheme:light){
+text{fill:#20364c}
+rect[fill="#f5faff"]{fill:#153659!important}
+}
+</style>
+<path d="M39 30h287" stroke="#50d9a9" opacity=".5" stroke-width="2"/>
+<circle cx="37" cy="30" r="10" fill="none" stroke="#50d9a9" stroke-width="2"/>
+<path d="M32 30l4 4 7-8" fill="none" stroke="#50d9a9" stroke-width="2"/>
+<text x="27" y="65" fill="#50d9a9" font-size="13" font-weight="700">CONCLUÍDO</text>
+<text x="27" y="96" fill="#f6faff" font-size="24" font-weight="700">Fundamentos</text>
+<text x="27" y="122" fill="#50d9a9" font-size="17" font-weight="600">Excel e SQL</text>
+<text x="27" y="153" fill="#c3d2e4" font-size="16" font-weight="400">Organizei dados de pagamentos</text>
+<text x="27" y="174" fill="#c3d2e4" font-size="16" font-weight="400">e calculei a taxa de aprovação</text>
+<text x="27" y="195" fill="#c3d2e4" font-size="16" font-weight="400">das transações da Órbita Pay.</text>
+<path d="M338 30h287" stroke="#4ccaff" opacity=".5" stroke-width="2"/>
+<circle cx="336" cy="30" r="10" fill="none" stroke="#4ccaff" stroke-width="2"/>
+<circle cx="336" cy="30" r="5" fill="#4ccaff"/>
+<text x="326" y="65" fill="#4ccaff" font-size="13" font-weight="700">EM ANDAMENTO</text>
+<text x="326" y="96" fill="#f6faff" font-size="24" font-weight="700">Análise e BI</text>
+<text x="326" y="122" fill="#4ccaff" font-size="17" font-weight="600">Power BI</text>
+<text x="326" y="153" fill="#c3d2e4" font-size="16" font-weight="400">Estou criando painéis para</text>
+<text x="326" y="174" fill="#c3d2e4" font-size="16" font-weight="400">comparar períodos e identificar</text>
+<text x="326" y="195" fill="#c3d2e4" font-size="16" font-weight="400">mudanças nos indicadores.</text>
+<circle cx="635" cy="30" r="10" fill="none" stroke="#b4b4e8" stroke-width="2"/>
+<text x="625" y="65" fill="#b4b4e8" font-size="13" font-weight="700">PRÓXIMOS PASSOS</text>
+<text x="625" y="96" fill="#f6faff" font-size="24" font-weight="700">Ciência de dados</text>
+<text x="625" y="122" fill="#b4b4e8" font-size="17" font-weight="600">Python e estatística</text>
+<text x="625" y="153" fill="#c3d2e4" font-size="16" font-weight="400">Quero testar hipóteses, estimar</text>
+<text x="625" y="174" fill="#c3d2e4" font-size="16" font-weight="400">tendências e avaliar as previsões</text>
+<text x="625" y="195" fill="#c3d2e4" font-size="16" font-weight="400">dos meus primeiros modelos.</text>
+<circle cx="37" cy="30" r="10" stroke="#50d9a9" stroke-width="2" fill="none" opacity="0">
+<animate attributeName="r" values="10;21;21" keyTimes="0;.32;1" dur="4.5s" begin="0.0s" repeatCount="indefinite"/>
+<animate attributeName="opacity" values=".95;0;0" keyTimes="0;.32;1" dur="4.5s" begin="0.0s" repeatCount="indefinite"/>
+</circle><circle cx="336" cy="30" r="10" stroke="#4ccaff" stroke-width="2" fill="none" opacity="0">
+<animate attributeName="r" values="10;21;21" keyTimes="0;.32;1" dur="4.5s" begin="1.5s" repeatCount="indefinite"/>
+<animate attributeName="opacity" values=".95;0;0" keyTimes="0;.32;1" dur="4.5s" begin="1.5s" repeatCount="indefinite"/>
+</circle><circle cx="635" cy="30" r="10" stroke="#b4b4e8" stroke-width="2" fill="none" opacity="0">
+<animate attributeName="r" values="10;21;21" keyTimes="0;.32;1" dur="4.5s" begin="3.0s" repeatCount="indefinite"/>
+<animate attributeName="opacity" values=".95;0;0" keyTimes="0;.32;1" dur="4.5s" begin="3.0s" repeatCount="indefinite"/>
+</circle><circle r="4" fill="#67dcff"><animateMotion path="M37 30H635" dur="4.5s" repeatCount="indefinite" calcMode="linear" keyPoints="0;1;1" keyTimes="0;.667;1"/><animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.04;.63;.667;1" dur="4.5s" repeatCount="indefinite"/></circle></svg>

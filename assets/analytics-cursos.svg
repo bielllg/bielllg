@@ -29,42 +29,42 @@
 <clipPath id="reveal"><rect x="42" y="42" width="390" height="140">
 <animate attributeName="width" values="0;390;390;0" keyTimes="0;.34;.94;1" dur="9s" repeatCount="indefinite"/>
 </rect></clipPath><g clip-path="url(#reveal)">
-<polygon points="49,172 49,131.4 83,156.1 117,134.9 151,52.0 185,157.9 219,142.0 253,172.0 287,172.0 321,172.0 355,140.2 389,140.2 423,133.2 423,172" fill="url(#area)"/><polyline points="49,131.4 83,156.1 117,134.9 151,52.0 185,157.9 219,142.0 253,172.0 287,172.0 321,172.0 355,140.2 389,140.2 423,133.2" fill="none" stroke="#27aeff" stroke-width="3"/>
+<polygon points="49,172 49,131.4 83,156.1 117,134.9 151,52.0 185,156.1 219,143.8 253,172.0 287,172.0 321,170.2 355,142.0 389,140.2 423,131.4 423,172" fill="url(#area)"/><polyline points="49,131.4 83,156.1 117,134.9 151,52.0 185,156.1 219,143.8 253,172.0 287,172.0 321,170.2 355,142.0 389,140.2 423,131.4" fill="none" stroke="#27aeff" stroke-width="3"/>
 <circle cx="49" cy="131.41176470588235" r="4" fill="white" stroke="#27aeff" stroke-width="2"/>
 <circle cx="83" cy="156.11764705882354" r="4" fill="white" stroke="#27aeff" stroke-width="2"/>
 <circle cx="117" cy="134.94117647058823" r="4" fill="white" stroke="#27aeff" stroke-width="2"/>
 <circle cx="151" cy="52.0" r="4" fill="white" stroke="#27aeff" stroke-width="2"/>
-<circle cx="185" cy="157.88235294117646" r="4" fill="white" stroke="#27aeff" stroke-width="2"/>
-<circle cx="219" cy="142.0" r="4" fill="white" stroke="#27aeff" stroke-width="2"/>
+<circle cx="185" cy="156.11764705882354" r="4" fill="white" stroke="#27aeff" stroke-width="2"/>
+<circle cx="219" cy="143.76470588235293" r="4" fill="white" stroke="#27aeff" stroke-width="2"/>
 <circle cx="253" cy="172.0" r="4" fill="white" stroke="#27aeff" stroke-width="2"/>
 <circle cx="287" cy="172.0" r="4" fill="white" stroke="#27aeff" stroke-width="2"/>
-<circle cx="321" cy="172.0" r="4" fill="white" stroke="#27aeff" stroke-width="2"/>
-<circle cx="355" cy="140.23529411764707" r="4" fill="white" stroke="#27aeff" stroke-width="2"/>
+<circle cx="321" cy="170.23529411764707" r="4" fill="white" stroke="#27aeff" stroke-width="2"/>
+<circle cx="355" cy="142.0" r="4" fill="white" stroke="#27aeff" stroke-width="2"/>
 <circle cx="389" cy="140.23529411764707" r="4" fill="white" stroke="#27aeff" stroke-width="2"/>
-<circle cx="423" cy="133.1764705882353" r="4" fill="white" stroke="#27aeff" stroke-width="2"/>
+<circle cx="423" cy="131.41176470588235" r="4" fill="white" stroke="#27aeff" stroke-width="2"/>
 </g>
-<circle cx="563" cy="122" r="63" fill="none" stroke="#238fff" stroke-width="17" stroke-dasharray="132.08339187206343 395.84067435231395" stroke-dashoffset="0" transform="rotate(-90 563 122)">
-<animate attributeName="stroke-dasharray" values="0 395.84067435231395;0 395.84067435231395;132.08339187206343 395.84067435231395;132.08339187206343 395.84067435231395;0 395.84067435231395" keyTimes="0;0.02;0.12677701443445213;.94;1" dur="9s" repeatCount="indefinite"/></circle>
+<circle cx="563" cy="122" r="63" fill="none" stroke="#238fff" stroke-width="17" stroke-dasharray="132.07792536110952 395.84067435231395" stroke-dashoffset="0" transform="rotate(-90 563 122)">
+<animate attributeName="stroke-dasharray" values="0 395.84067435231395;0 395.84067435231395;132.07792536110952 395.84067435231395;132.07792536110952 395.84067435231395;0 395.84067435231395" keyTimes="0;0.02;0.12677259527386914;.94;1" dur="9s" repeatCount="indefinite"/></circle>
 <rect x="660" y="55" width="13" height="13" rx="7" fill="#238fff" stroke="none"/>
 <text x="682" y="67" font-size="14" fill="#eef5ff" text-anchor="start" font-weight="400">JavaScript</text>
 <text x="901" y="67" font-size="14" fill="#eef5ff" text-anchor="end" font-weight="400">33,4%</text>
-<circle cx="563" cy="122" r="63" fill="none" stroke="#ffce4b" stroke-width="17" stroke-dasharray="119.38580090762117 395.84067435231395" stroke-dashoffset="-132.08339187206343" transform="rotate(-90 563 122)">
-<animate attributeName="stroke-dasharray" values="0 395.84067435231395;0 395.84067435231395;119.38580090762117 395.84067435231395;119.38580090762117 395.84067435231395;0 395.84067435231395" keyTimes="0;0.12677701443445213;0.22328921938395205;.94;1" dur="9s" repeatCount="indefinite"/></circle>
+<circle cx="563" cy="122" r="63" fill="none" stroke="#ffce4b" stroke-width="17" stroke-dasharray="119.38085990952027 395.84067435231395" stroke-dashoffset="-132.07792536110952" transform="rotate(-90 563 122)">
+<animate attributeName="stroke-dasharray" values="0 395.84067435231395;0 395.84067435231395;119.38085990952027 395.84067435231395;119.38085990952027 395.84067435231395;0 395.84067435231395" keyTimes="0;0.12677259527386914;0.2232808058905611;.94;1" dur="9s" repeatCount="indefinite"/></circle>
 <rect x="660" y="84" width="13" height="13" rx="7" fill="#ffce4b" stroke="none"/>
 <text x="682" y="96" font-size="14" fill="#eef5ff" text-anchor="start" font-weight="400">HTML</text>
 <text x="901" y="96" font-size="14" fill="#eef5ff" text-anchor="end" font-weight="400">30,2%</text>
-<circle cx="563" cy="122" r="63" fill="none" stroke="#ff794e" stroke-width="17" stroke-dasharray="93.08439966875821 395.84067435231395" stroke-dashoffset="-251.4691927796846" transform="rotate(-90 563 122)">
-<animate attributeName="stroke-dasharray" values="0 395.84067435231395;0 395.84067435231395;93.08439966875821 395.84067435231395;93.08439966875821 395.84067435231395;0 395.84067435231395" keyTimes="0;0.22328921938395205;0.29853921218153656;.94;1" dur="9s" repeatCount="indefinite"/></circle>
+<circle cx="563" cy="122" r="63" fill="none" stroke="#ff794e" stroke-width="17" stroke-dasharray="93.08054720189457 395.84067435231395" stroke-dashoffset="-251.4587852706298" transform="rotate(-90 563 122)">
+<animate attributeName="stroke-dasharray" values="0 395.84067435231395;0 395.84067435231395;93.08054720189457 395.84067435231395;93.08054720189457 395.84067435231395;0 395.84067435231395" keyTimes="0;0.2232808058905611;0.2985276843305865;.94;1" dur="9s" repeatCount="indefinite"/></circle>
 <rect x="660" y="113" width="13" height="13" rx="7" fill="#ff794e" stroke="none"/>
 <text x="682" y="125" font-size="14" fill="#eef5ff" text-anchor="start" font-weight="400">TypeScript</text>
 <text x="901" y="125" font-size="14" fill="#eef5ff" text-anchor="end" font-weight="400">23,5%</text>
-<circle cx="563" cy="122" r="63" fill="none" stroke="#9776fa" stroke-width="17" stroke-dasharray="30.177729441160984 395.84067435231395" stroke-dashoffset="-344.5535924484428" transform="rotate(-90 563 122)">
-<animate attributeName="stroke-dasharray" values="0 395.84067435231395;0 395.84067435231395;30.177729441160984 395.84067435231395;30.177729441160984 395.84067435231395;0 395.84067435231395" keyTimes="0;0.2985392121815366;0.3229350715433174;.94;1" dur="9s" repeatCount="indefinite"/></circle>
+<circle cx="563" cy="122" r="63" fill="none" stroke="#9776fa" stroke-width="17" stroke-dasharray="30.17648048104408 395.84067435231395" stroke-dashoffset="-344.5393324725244" transform="rotate(-90 563 122)">
+<animate attributeName="stroke-dasharray" values="0 395.84067435231395;0 395.84067435231395;30.17648048104408 395.84067435231395;30.17648048104408 395.84067435231395;0 395.84067435231395" keyTimes="0;0.2985276843305866;0.32292253402543997;.94;1" dur="9s" repeatCount="indefinite"/></circle>
 <rect x="660" y="142" width="13" height="13" rx="7" fill="#9776fa" stroke="none"/>
 <text x="682" y="154" font-size="14" fill="#eef5ff" text-anchor="start" font-weight="400">CSS</text>
 <text x="901" y="154" font-size="14" fill="#eef5ff" text-anchor="end" font-weight="400">7,6%</text>
-<circle cx="563" cy="122" r="63" fill="none" stroke="#71869d" stroke-width="17" stroke-dasharray="21.109352462710156 395.84067435231395" stroke-dashoffset="-374.7313218896038" transform="rotate(-90 563 122)">
-<animate attributeName="stroke-dasharray" values="0 395.84067435231395;0 395.84067435231395;21.109352462710156 395.84067435231395;21.109352462710156 395.84067435231395;0 395.84067435231395" keyTimes="0;0.3229350715433174;0.3400000000000001;.94;1" dur="9s" repeatCount="indefinite"/></circle>
+<circle cx="563" cy="122" r="63" fill="none" stroke="#71869d" stroke-width="17" stroke-dasharray="21.124861398745512 395.84067435231395" stroke-dashoffset="-374.7158129535685" transform="rotate(-90 563 122)">
+<animate attributeName="stroke-dasharray" values="0 395.84067435231395;0 395.84067435231395;21.124861398745512 395.84067435231395;21.124861398745512 395.84067435231395;0 395.84067435231395" keyTimes="0;0.32292253402543997;0.3400000000000001;.94;1" dur="9s" repeatCount="indefinite"/></circle>
 <rect x="660" y="171" width="13" height="13" rx="7" fill="#71869d" stroke="none"/>
 <text x="682" y="183" font-size="14" fill="#eef5ff" text-anchor="start" font-weight="400">Outras</text>
 <text x="901" y="183" font-size="14" fill="#eef5ff" text-anchor="end" font-weight="400">5,3%</text>
@@ -108,37 +108,37 @@
 </g></g></g>
 <text x="227" y="565" font-size="14" fill="#afc4da" text-anchor="middle" font-weight="400">Valores ilustrativos</text>
 <rect x="467" y="226" width="452" height="360" rx="10" fill="#0c121a" stroke="#354250"/>
-<text x="484" y="256" font-size="18" fill="#eef5ff" text-anchor="start" font-weight="700">Distribuição do portfólio</text>
-<text x="484" y="280" font-size="14" fill="#afc4da" text-anchor="start" font-weight="700">Áreas de dados</text>
-<text x="901" y="280" font-size="13" fill="#afc4da" text-anchor="end" font-weight="400">1 ponto por projeto</text>
-<text x="484" y="303" font-size="14" fill="#eef5ff" text-anchor="start" font-weight="400">Análise de Dados</text>
-<path d="M654 298h248" stroke="#243546" stroke-dasharray="3 4"/>
-<rect x="659" y="285" width="111" height="24" rx="10" fill="#0c121a" stroke="none"/>
-<circle cx="667" cy="298" r="5.5" fill="#ffbe55"/>
-<text x="679" y="303" font-size="14" fill="#eef5ff" text-anchor="start" font-weight="400">DataWork</text>
-<rect x="776" y="285" width="111" height="24" rx="10" fill="#0c121a" stroke="none"/>
-<circle cx="784" cy="298" r="5.5" fill="#409cff"/>
-<text x="796" y="303" font-size="14" fill="#eef5ff" text-anchor="start" font-weight="400">Campo 90</text>
-<text x="484" y="328" font-size="14" fill="#eef5ff" text-anchor="start" font-weight="400">Business Intelligence (BI)</text>
-<path d="M654 323h248" stroke="#243546" stroke-dasharray="3 4"/>
-<rect x="659" y="310" width="111" height="24" rx="10" fill="#0c121a" stroke="none"/>
-<circle cx="667" cy="323" r="5.5" fill="#409cff"/>
-<text x="679" y="328" font-size="14" fill="#eef5ff" text-anchor="start" font-weight="400">UrbanFlow</text>
-<text x="484" y="353" font-size="14" fill="#eef5ff" text-anchor="start" font-weight="400">Ciência de Dados</text>
-<path d="M654 348h248" stroke="#243546" stroke-dasharray="3 4"/>
-<text x="484" y="378" font-size="14" fill="#eef5ff" text-anchor="start" font-weight="400">Machine Learning</text>
-<path d="M654 373h248" stroke="#243546" stroke-dasharray="3 4"/>
-<text x="484" y="403" font-size="14" fill="#eef5ff" text-anchor="start" font-weight="400">Inteligência Artificial (IA)</text>
-<path d="M654 398h248" stroke="#243546" stroke-dasharray="3 4"/>
-<text x="484" y="428" font-size="14" fill="#eef5ff" text-anchor="start" font-weight="400">MLOps</text>
-<path d="M654 423h248" stroke="#243546" stroke-dasharray="3 4"/>
-<text x="484" y="457" font-size="14" fill="#afc4da" text-anchor="start" font-weight="700">Categorias de projetos</text>
-<circle cx="490" cy="478" r="5" fill="#409cff"/>
-<text x="505" y="483" font-size="14" fill="#eef5ff" text-anchor="start" font-weight="400">Grandes projetos</text>
-<circle cx="490" cy="504" r="5" fill="#32dece"/>
-<text x="505" y="509" font-size="14" fill="#eef5ff" text-anchor="start" font-weight="400">Pesquisas e investigações estatísticas</text>
-<circle cx="490" cy="530" r="5" fill="#bc93ff"/>
-<text x="505" y="535" font-size="14" fill="#eef5ff" text-anchor="start" font-weight="400">Experimentos científicos e computacionais</text>
-<circle cx="490" cy="556" r="5" fill="#ffbe55"/>
-<text x="505" y="561" font-size="14" fill="#eef5ff" text-anchor="start" font-weight="400">Estudos e demonstrações de conceitos</text>
+<text x="485" y="256" font-size="18" fill="#eef5ff" text-anchor="start" font-weight="700">Cursos e certificações</text>
+<rect x="486" y="275" width="36" height="36" rx="9" fill="white" stroke="none"/>
+<svg x="492" y="281" width="24" height="24" viewBox="0 0 256 262"><path fill="#4285f4" d="M255.878 133.451c0-10.734-.871-18.567-2.756-26.69H130.55v48.448h71.947c-1.45 12.04-9.283 30.172-26.69 42.356l-.244 1.622l38.755 30.023l2.685.268c24.659-22.774 38.875-56.282 38.875-96.027"/><path fill="#34a853" d="M130.55 261.1c35.248 0 64.839-11.605 86.453-31.622l-41.196-31.913c-11.024 7.688-25.82 13.055-45.257 13.055c-34.523 0-63.824-22.773-74.269-54.25l-1.531.13l-40.298 31.187l-.527 1.465C35.393 231.798 79.49 261.1 130.55 261.1"/><path fill="#fbbc05" d="M56.281 156.37c-2.756-8.123-4.351-16.827-4.351-25.82c0-8.994 1.595-17.697 4.206-25.82l-.073-1.73L15.26 71.312l-1.335.635C5.077 89.644 0 109.517 0 130.55s5.077 40.905 13.925 58.602z"/><path fill="#eb4335" d="M130.55 50.479c24.514 0 41.05 10.589 50.479 19.438l36.844-35.974C195.245 12.91 165.798 0 130.55 0C79.49 0 35.393 29.301 13.925 71.947l42.211 32.783c10.59-31.477 39.891-54.251 74.414-54.251"/></svg>
+<rect x="510" y="299" width="17" height="17" rx="8" fill="white" stroke="none"/>
+<svg x="513" y="302" width="11" height="11" viewBox="0 0 24 24"><path fill="#0056d2" d="M11.374 23.977c-4.183-.21-8.006-2.626-9.959-6.347c-2.097-3.858-1.871-8.864.732-12.454C4.748 1.338 9.497-.698 14.281.23c4.583.857 8.351 4.494 9.358 8.911c1.122 4.344-.423 9.173-3.925 12.04c-2.289 1.953-5.295 2.956-8.34 2.797zm7.705-8.05a589 589 0 0 0-3.171-1.887c-.903 1.483-2.885 2.248-4.57 1.665c-2.024-.639-3.394-2.987-2.488-5.134c.801-2.009 2.79-2.707 4.357-2.464a4.2 4.2 0 0 1 2.623 1.669c1.077-.631 2.128-1.218 3.173-1.855c-2.03-3.118-6.151-4.294-9.656-2.754c-3.13 1.423-4.89 4.68-4.388 7.919c.54 3.598 3.73 6.486 7.716 6.404a7.66 7.66 0 0 0 6.404-3.563"/></svg>
+<text x="540" y="289" font-size="17" fill="#eef5ff" text-anchor="start" font-weight="700">Análise de Dados</text>
+<text x="540" y="309" font-size="14" fill="#afc4da" text-anchor="start" font-weight="400">Certificado Profissional do Google · Coursera</text>
+<rect x="485" y="327" width="414" height="1" rx="0" fill="#233040" stroke="none"/>
+<rect x="486" y="339" width="36" height="36" rx="9" fill="white" stroke="none"/>
+<svg x="492" y="345" width="24" height="24" viewBox="0 0 256 262"><path fill="#4285f4" d="M255.878 133.451c0-10.734-.871-18.567-2.756-26.69H130.55v48.448h71.947c-1.45 12.04-9.283 30.172-26.69 42.356l-.244 1.622l38.755 30.023l2.685.268c24.659-22.774 38.875-56.282 38.875-96.027"/><path fill="#34a853" d="M130.55 261.1c35.248 0 64.839-11.605 86.453-31.622l-41.196-31.913c-11.024 7.688-25.82 13.055-45.257 13.055c-34.523 0-63.824-22.773-74.269-54.25l-1.531.13l-40.298 31.187l-.527 1.465C35.393 231.798 79.49 261.1 130.55 261.1"/><path fill="#fbbc05" d="M56.281 156.37c-2.756-8.123-4.351-16.827-4.351-25.82c0-8.994 1.595-17.697 4.206-25.82l-.073-1.73L15.26 71.312l-1.335.635C5.077 89.644 0 109.517 0 130.55s5.077 40.905 13.925 58.602z"/><path fill="#eb4335" d="M130.55 50.479c24.514 0 41.05 10.589 50.479 19.438l36.844-35.974C195.245 12.91 165.798 0 130.55 0C79.49 0 35.393 29.301 13.925 71.947l42.211 32.783c10.59-31.477 39.891-54.251 74.414-54.251"/></svg>
+<rect x="510" y="363" width="17" height="17" rx="8" fill="white" stroke="none"/>
+<svg x="513" y="366" width="11" height="11" viewBox="0 0 24 24"><path fill="#0056d2" d="M11.374 23.977c-4.183-.21-8.006-2.626-9.959-6.347c-2.097-3.858-1.871-8.864.732-12.454C4.748 1.338 9.497-.698 14.281.23c4.583.857 8.351 4.494 9.358 8.911c1.122 4.344-.423 9.173-3.925 12.04c-2.289 1.953-5.295 2.956-8.34 2.797zm7.705-8.05a589 589 0 0 0-3.171-1.887c-.903 1.483-2.885 2.248-4.57 1.665c-2.024-.639-3.394-2.987-2.488-5.134c.801-2.009 2.79-2.707 4.357-2.464a4.2 4.2 0 0 1 2.623 1.669c1.077-.631 2.128-1.218 3.173-1.855c-2.03-3.118-6.151-4.294-9.656-2.754c-3.13 1.423-4.89 4.68-4.388 7.919c.54 3.598 3.73 6.486 7.716 6.404a7.66 7.66 0 0 0 6.404-3.563"/></svg>
+<text x="540" y="353" font-size="17" fill="#eef5ff" text-anchor="start" font-weight="700">Inteligência Artificial (IA)</text>
+<text x="540" y="373" font-size="14" fill="#afc4da" text-anchor="start" font-weight="400">Certificado Profissional do Google · Coursera</text>
+<rect x="485" y="391" width="414" height="1" rx="0" fill="#233040" stroke="none"/>
+<rect x="486" y="403" width="36" height="36" rx="9" fill="white" stroke="none"/>
+<svg x="492" y="409" width="24" height="24" viewBox="0 0 256 262"><path fill="#4285f4" d="M255.878 133.451c0-10.734-.871-18.567-2.756-26.69H130.55v48.448h71.947c-1.45 12.04-9.283 30.172-26.69 42.356l-.244 1.622l38.755 30.023l2.685.268c24.659-22.774 38.875-56.282 38.875-96.027"/><path fill="#34a853" d="M130.55 261.1c35.248 0 64.839-11.605 86.453-31.622l-41.196-31.913c-11.024 7.688-25.82 13.055-45.257 13.055c-34.523 0-63.824-22.773-74.269-54.25l-1.531.13l-40.298 31.187l-.527 1.465C35.393 231.798 79.49 261.1 130.55 261.1"/><path fill="#fbbc05" d="M56.281 156.37c-2.756-8.123-4.351-16.827-4.351-25.82c0-8.994 1.595-17.697 4.206-25.82l-.073-1.73L15.26 71.312l-1.335.635C5.077 89.644 0 109.517 0 130.55s5.077 40.905 13.925 58.602z"/><path fill="#eb4335" d="M130.55 50.479c24.514 0 41.05 10.589 50.479 19.438l36.844-35.974C195.245 12.91 165.798 0 130.55 0C79.49 0 35.393 29.301 13.925 71.947l42.211 32.783c10.59-31.477 39.891-54.251 74.414-54.251"/></svg>
+<rect x="510" y="427" width="17" height="17" rx="8" fill="white" stroke="none"/>
+<svg x="513" y="430" width="11" height="11" viewBox="0 0 24 24"><path fill="#0056d2" d="M11.374 23.977c-4.183-.21-8.006-2.626-9.959-6.347c-2.097-3.858-1.871-8.864.732-12.454C4.748 1.338 9.497-.698 14.281.23c4.583.857 8.351 4.494 9.358 8.911c1.122 4.344-.423 9.173-3.925 12.04c-2.289 1.953-5.295 2.956-8.34 2.797zm7.705-8.05a589 589 0 0 0-3.171-1.887c-.903 1.483-2.885 2.248-4.57 1.665c-2.024-.639-3.394-2.987-2.488-5.134c.801-2.009 2.79-2.707 4.357-2.464a4.2 4.2 0 0 1 2.623 1.669c1.077-.631 2.128-1.218 3.173-1.855c-2.03-3.118-6.151-4.294-9.656-2.754c-3.13 1.423-4.89 4.68-4.388 7.919c.54 3.598 3.73 6.486 7.716 6.404a7.66 7.66 0 0 0 6.404-3.563"/></svg>
+<text x="540" y="417" font-size="17" fill="#eef5ff" text-anchor="start" font-weight="700">Gerenciamento de Projetos</text>
+<text x="540" y="437" font-size="14" fill="#afc4da" text-anchor="start" font-weight="400">Certificado Profissional do Google · Coursera</text>
+<rect x="485" y="455" width="414" height="1" rx="0" fill="#233040" stroke="none"/>
+<rect x="486" y="467" width="36" height="36" rx="9" fill="white" stroke="none"/>
+<svg x="493" y="473" width="23" height="23" viewBox="0 0 24 24"><path fill="#892de1" d="M12 0L5.81 3.573v3.574l6.189-3.574l6.191 3.574V3.573zM5.81 10.148v8.144c0 1.85.589 3.243 1.741 4.234S10.177 24 11.973 24s3.269-.482 4.448-1.474c1.179-.991 1.768-2.439 1.768-4.314v-8.064h-3.242v7.85c0 2.036-1.509 3.055-2.948 3.055c-1.428 0-2.947-.991-2.947-3.027v-7.878z"/></svg>
+<text x="540" y="475" font-size="15" fill="#eef5ff" text-anchor="start" font-weight="700">O curso completo de Banco de Dados e SQL,</text>
+<text x="540" y="492" font-size="15" fill="#eef5ff" text-anchor="start" font-weight="700">sem mistérios!</text>
+<text x="540" y="510" font-size="13" fill="#afc4da" text-anchor="start" font-weight="400">Felipe Mafra · Udemy</text>
+<rect x="485" y="519" width="414" height="1" rx="0" fill="#233040" stroke="none"/>
+<rect x="486" y="531" width="36" height="36" rx="9" fill="white" stroke="none"/>
+<svg x="493" y="537" width="23" height="23" viewBox="0 0 24 24"><path fill="#892de1" d="M12 0L5.81 3.573v3.574l6.189-3.574l6.191 3.574V3.573zM5.81 10.148v8.144c0 1.85.589 3.243 1.741 4.234S10.177 24 11.973 24s3.269-.482 4.448-1.474c1.179-.991 1.768-2.439 1.768-4.314v-8.064h-3.242v7.85c0 2.036-1.509 3.055-2.948 3.055c-1.428 0-2.947-.991-2.947-3.027v-7.878z"/></svg>
+<text x="540" y="539" font-size="15" fill="#eef5ff" text-anchor="start" font-weight="700">Estatística para Ciência de Dados</text>
+<text x="540" y="556" font-size="15" fill="#eef5ff" text-anchor="start" font-weight="700">e Machine Learning</text>
+<text x="540" y="574" font-size="13" fill="#afc4da" text-anchor="start" font-weight="400">Jones Granatyr · Udemy</text>
 </svg>

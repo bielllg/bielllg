@@ -12,7 +12,9 @@
 
 ## GitHub Analytics
 
-![Evolução das contribuições, linguagens, radar ilustrativo de ferramentas e distribuição dos três projetos por área e categoria](assets/portfolio.svg)
+![Evolução mensal, linguagens, radar ilustrativo e cursos do Google na Coursera e da Udemy.](assets/analytics-cursos.svg)
+
+![Projetos — 122 ideias por área e categoria. Análise de Dados 38, BI 17, Ciência de Dados 26, Machine Learning 23, IA 12 e MLOps 6.](assets/ideias.svg)
 
 ## Tecnologias e ferramentas de estudo
 
@@ -20,6 +22,6 @@
 
 ## Jornada em dados
 
-![Fundamentos, Excel e SQL concluídos. Análise e BI em andamento. Próximas etapas — estatística e Python, machine learning e projetos integrados.](assets/jornada.svg)
+![Fundamentos, Excel e SQL concluídos. Análise e BI em andamento. Próximas etapas — estatística e Python, machine learning e projetos integrados.](assets/trilha.svg)
 
 > Dados contam histórias, e meu objetivo é aprender a contá-las cada vez melhor.

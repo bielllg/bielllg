@@ -131,43 +131,45 @@ for i,tool in enumerate(tools):
 add('</g></g></g>')
 label(227,565,"Valores ilustrativos",14,muted,"middle")
 
-# Os projetos são classificados pela área principal e pela natureza da entrega.
+def logo(name, x, y, size):
+    source = Path(f"assets/{name}.svg").read_text(encoding="utf8")
+    content = source[source.index("viewBox="):]
+    add(f'<svg x="{x}" y="{y}" width="{size}" height="{size}" {content}')
+
 box(467,226,452,360)
-label(484,256,"Distribuição do portfólio",18,weight=700)
-label(484,280,"Áreas de dados",14,muted,weight=700)
-label(901,280,"1 ponto por projeto",13,muted,"end")
-categories = [
-    ("Grandes projetos", "#409cff"),
-    ("Pesquisas e investigações estatísticas", "#32dece"),
-    ("Experimentos científicos e computacionais", "#bc93ff"),
-    ("Estudos e demonstrações de conceitos", "#ffbe55"),
+label(485,256,"Cursos e certificações",18,weight=700)
+courses = [
+    ("Análise de Dados", "Certificado Profissional do Google · Coursera"),
+    ("Inteligência Artificial (IA)", "Certificado Profissional do Google · Coursera"),
+    ("Gerenciamento de Projetos", "Certificado Profissional do Google · Coursera"),
+    ("O curso completo de Banco de Dados e SQL, sem mistérios!", "Felipe Mafra · Udemy"),
+    ("Estatística para Ciência de Dados e Machine Learning", "Jones Granatyr · Udemy"),
 ]
-areas = {
-    "Análise de Dados": [("DataWork", 3), ("Campo 90", 0)],
-    "Business Intelligence (BI)": [("UrbanFlow", 0)],
-    "Ciência de Dados": [],
-    "Machine Learning": [],
-    "Inteligência Artificial (IA)": [],
-    "MLOps": [],
-}
-for row,(area,projects) in enumerate(areas.items()):
-    y = 303 + row*25
-    label(484,y,area,14)
-    add(f'<path d="M654 {y-5}h248" stroke="#243546" stroke-dasharray="3 4"/>')
-    for col,(project,category) in enumerate(projects):
-        x = 667 + col*117
-        color = categories[category][1]
-        box(x-8,y-18,111,24,"#0c121a","none")
-        add(f'<circle cx="{x}" cy="{y-5}" r="5.5" fill="{color}"/>')
-        label(x+12,y,project,14)
-label(484,457,"Categorias de projetos",14,muted,weight=700)
-for i,(category,color) in enumerate(categories):
-    y = 483 + i*26
-    add(f'<circle cx="490" cy="{y-5}" r="5" fill="{color}"/>')
-    label(505,y,category,14)
+for index, (title, provider) in enumerate(courses):
+    y = 289 + 64*index
+    if index:
+        box(485,y-26,414,1,"#233040","none",0)
+    box(486,y-14,36,36,"white","none",9)
+    if index < 3:
+        logo("google-icon",492,y-8,24)
+        box(510,y+10,17,17,"white","none",8)
+        logo("coursera",513,y+13,11)
+    else:
+        logo("udemy",493,y-8,23)
+    if index == 3:
+        label(540,y-6,"O curso completo de Banco de Dados e SQL,",15,weight=700)
+        label(540,y+11,"sem mistérios!",15,weight=700)
+        label(540,y+29,provider,13,muted)
+    elif index == 4:
+        label(540,y-6,"Estatística para Ciência de Dados",15,weight=700)
+        label(540,y+11,"e Machine Learning",15,weight=700)
+        label(540,y+29,provider,13,muted)
+    else:
+        label(540,y,title,17,weight=700)
+        label(540,y+20,provider,14,muted)
 
 add("</svg>")
 result = "\n".join(parts)
 ElementTree.fromstring(result)
-Path("assets/portfolio.svg").write_text(result,encoding="utf8")
+Path("assets/analytics-cursos.svg").write_text(result,encoding="utf8")
 

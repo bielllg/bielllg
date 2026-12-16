@@ -16,7 +16,7 @@ jobs:
       - run: |
           git config user.name github-actions[bot]
           git config user.email 41898282+github-actions[bot]@users.noreply.github.com
-          git add assets/portfolio.svg
+          git add assets/analytics-cursos.svg
           git diff --cached --quiet && exit 0
           git commit -m "Atualizar gráficos de atividade"
           git push
