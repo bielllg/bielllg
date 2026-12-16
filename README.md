@@ -1,4 +1,4 @@
-![Gabriel — Análise e Ciência de Dados. Estudo BI, SQL e Python.](assets/whoami.svg)
+![Gabriel — Análise e Ciência de Dados. Estudo BI, SQL e Python.](assets/gabriel.svg)
 
 ## Principais projetos
 
