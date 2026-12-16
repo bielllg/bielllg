@@ -14,7 +14,7 @@
 
 ![Evolução mensal, linguagens, radar ilustrativo e cursos do Google na Coursera e da Udemy.](assets/analytics-cursos.svg)
 
-![Projetos — 122 ideias por área e categoria. Análise de Dados 38, BI 17, Ciência de Dados 26, Machine Learning 23, IA 12 e MLOps 6.](assets/enxame.svg)
+![Projetos — 122 ideias por área e categoria. Análise de Dados 38, BI 17, Ciência de Dados 26, Machine Learning 23, IA 12 e MLOps 6.](assets/projetos-por-area.svg)
 
 ## Tecnologias e ferramentas de estudo
 
