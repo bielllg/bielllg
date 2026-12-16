@@ -76,10 +76,14 @@ for i,(month,n) in enumerate(series):
     points.append((x,172-120*n/peak))
     label(x,195,"Jan Fev Mar Abr Mai Jun Jul Ago Set Out Nov Dez".split()[int(month[-2:])-1],13,muted,"middle")
 line = " ".join(f"{x},{y:.1f}" for x,y in points)
+add("""<clipPath id="reveal"><rect x="42" y="42" width="390" height="140">
+<animate attributeName="width" values="0;390;390;0" keyTimes="0;.34;.94;1" dur="9s" repeatCount="indefinite"/>
+</rect></clipPath><g clip-path="url(#reveal)">""")
 add(f'<polygon points="49,172 {line} 423,172" fill="url(#area)"/><polyline points="{line}" fill="none" stroke="{blue}" stroke-width="3"/>')
 for x,y in points:
     add(f'<circle cx="{x}" cy="{y}" r="4" fill="white" stroke="{blue}" stroke-width="2"/>')
 
+add("</g>")
 offset = 0
 groups = languages.most_common(4)
 groups.append(("Outras",sum(languages.values())-sum(n for _,n in groups)))
@@ -87,7 +91,14 @@ for i,(name,n) in enumerate(groups):
     ratio = n/sum(languages.values())
     color = ["#238fff","#ffce4b","#ff794e","#9776fa","#71869d"][i]
     length = 2*pi*63
-    add(f'<circle cx="563" cy="122" r="63" fill="none" stroke="{color}" stroke-width="17" stroke-dasharray="{ratio*length} {length}" stroke-dashoffset="{-offset}" transform="rotate(-90 563 122)"/>')
+    start = .02 + .32 * offset / length
+    finish = start + .32 * ratio
+    if not n:
+        continue
+    add(f'<circle cx="563" cy="122" r="63" fill="none" stroke="{color}" stroke-width="17" stroke-dasharray="{ratio*length} {length}" stroke-dashoffset="{-offset}" transform="rotate(-90 563 122)">')
+    empty = f"0 {length}"
+    full = f"{ratio*length} {length}"
+    add(f'<animate attributeName="stroke-dasharray" values="{empty};{empty};{full};{full};{empty}" keyTimes="0;{start};{finish};.94;1" dur="9s" repeatCount="indefinite"/></circle>')
     offset += ratio*length
     box(660,55+i*29,13,13,color,"none",7)
     label(682,67+i*29,name,14)
@@ -98,7 +109,12 @@ label(563,141,"linguagens",13,muted,"middle")
 for i,name in enumerate("Seg Ter Qua Qui Sex Sáb Dom".split()):
     x = 44+60*i
     height = 111*weekdays[i]/max(1,max(weekdays.values()))
-    box(x-18,399-height,36,height,"url(#area)",blue,3)
+    start = .02 + i * .024
+    times = f"0;{start};{start + .18};.94;1"
+    add(f'<rect x="{x-18}" y="{399-height}" width="36" height="{height}" rx="3" fill="url(#area)" stroke="{blue}">')
+    for attribute, low, high in [("y",399,399-height), ("height",0,height)]:
+        add(f'<animate attributeName="{attribute}" values="{low};{low};{high};{high};{low}" keyTimes="{times}" dur="9s" repeatCount="indefinite"/>')
+    add("</rect>")
     label(x,391-height,weekdays[i],15,anchor="middle")
     label(x,421,name,14,muted,"middle")
     label(485,282+i*17,name,13,muted)
@@ -131,5 +147,5 @@ label(460,741,"Código de repositórios públicos próprios · Sequências dos �
 add("</svg>")
 result = "\n".join(parts)
 ElementTree.fromstring(result)
-Path("assets/analytics.svg").write_text(result,encoding="utf8")
+Path("assets/dashboard.svg").write_text(result,encoding="utf8")
 

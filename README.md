@@ -1,4 +1,4 @@
-![Gabriel — Análise e Ciência de Dados. Estudo BI, SQL e Python.](assets/gabriel-pixels.svg)
+![Gabriel — Análise e Ciência de Dados. Estudo BI, SQL e Python.](assets/gabriel.svg)
 
 ## Principais projetos
 
@@ -10,14 +10,14 @@
 
 ## GitHub Analytics
 
-![Contribuições, linguagens, atividade semanal, horários dos commits e sequências](assets/analytics.svg)
+![Contribuições, linguagens, atividade semanal, horários dos commits e sequências](assets/dashboard.svg)
 
 ## Tecnologias e ferramentas de estudo
 
-![Excel, Power BI, MySQL, PostgreSQL, Python, Pandas, NumPy, Jupyter, Matplotlib, Scikit-learn, Git e Docker](assets/tools.svg)
+![Excel, Power BI, MySQL, PostgreSQL, Python, Pandas, NumPy, Jupyter, Matplotlib, Scikit-learn, Git e Docker](assets/floating.svg)
 
 ## Jornada em dados
 
-![Fundamentos, Excel e SQL concluídos. Análise e BI em andamento. Próximas etapas — estatística e Python, machine learning e projetos integrados.](assets/journey.svg)
+![Fundamentos, Excel e SQL concluídos. Análise e BI em andamento. Próximas etapas — estatística e Python, machine learning e projetos integrados.](assets/path.svg)
 
 > Dados contam histórias, e meu objetivo é aprender a contá-las cada vez melhor.
