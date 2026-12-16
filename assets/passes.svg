@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="292" viewBox="0 0 320 292" font-family="Arial,sans-serif">
+<rect width="320" height="292" rx="10" fill="#0a111b"/>
+<defs><clipPath id="top"><rect width="320" height="136" rx="10"/></clipPath></defs>
+<g clip-path="url(#top)">
+<defs><pattern id="turf" width="48" height="136" patternUnits="userSpaceOnUse"><rect width="48" height="136" fill="#0c5946"/><rect width="24" height="136" fill="#116650"/></pattern></defs>
+<rect width="320" height="136" fill="url(#turf)"/>
+<g fill="none" stroke="#abe5ca" stroke-width="1.4" opacity=".8">
+<rect x="14" y="9" width="292" height="118"/><circle cx="160" cy="68" r="23"/>
+<path d="M160 9v118M14 32h42v72H14M306 32h-42v72h42M14 49h16v38H14M306 49h-16v38h16M56 52q19 16 0 32M264 52q-19 16 0 32M14 54H6v28h8M306 54h8v28h-8"/>
+</g>
+<path d="M36 68 83 99 117 40 172 83 218 28 246 94 286 64" stroke="#d1ffeb" stroke-width="2" stroke-dasharray="4 4" fill="none"/>
+<circle cx="36" cy="68" r="6" fill="#ffe376" stroke="#173d33" stroke-width="2"/>
+<circle cx="83" cy="99" r="6" fill="#ffe376" stroke="#173d33" stroke-width="2"/>
+<circle cx="117" cy="40" r="6" fill="#ffe376" stroke="#173d33" stroke-width="2"/>
+<circle cx="172" cy="83" r="6" fill="#ffe376" stroke="#173d33" stroke-width="2"/>
+<circle cx="218" cy="28" r="6" fill="#ffe376" stroke="#173d33" stroke-width="2"/>
+<circle cx="246" cy="94" r="6" fill="#ffe376" stroke="#173d33" stroke-width="2"/>
+<circle cx="286" cy="64" r="6" fill="#ffe376" stroke="#173d33" stroke-width="2"/>
+<circle cx="76" cy="47" r="4" fill="#2e91fc" stroke="#bce8ff"/>
+<circle cx="144" cy="100" r="4" fill="#2e91fc" stroke="#bce8ff"/>
+<circle cx="193" cy="41" r="4" fill="#2e91fc" stroke="#bce8ff"/>
+<circle cx="228" cy="73" r="4" fill="#2e91fc" stroke="#bce8ff"/>
+<circle cx="274" cy="97" r="4" fill="#2e91fc" stroke="#bce8ff"/>
+<g>
+<animateMotion path="M36 68 83 99 117 40 172 83 218 28 246 94 286 64" calcMode="linear" keyPoints="0;1;1" keyTimes="0;.88;1" dur="6s" repeatCount="indefinite"/>
+<circle cy="2" r="12" fill="#001d18" opacity=".5"/>
+<g>
+<animateTransform attributeName="transform" type="rotate" from="0" to="1080" dur="6s" repeatCount="indefinite"/>
+<circle r="10" fill="#fff" stroke="#071824" stroke-width="1.5"/>
+<path d="M0-4L4-1 2.5 3.5H-2.5L-4-1Z M-3-9L0-7 3-9 M9-4L7-2 10 1 M8 6L5 6 4 9 M-4 9L-5 6-8 6 M-10 1L-7-2-9-4" fill="#071824"/>
+</g></g>
+</g><rect x="1" y="1" width="318" height="290" rx="10" fill="none" stroke="#354250"/>
+<text x="18" y="158" fill="#49e1b0" font-size="13" font-weight="700" text-anchor="start">FUTEBOL</text>
+<text x="18" y="187" fill="#f1f7ff" font-size="23" font-weight="700" text-anchor="start">Campo 90</text>
+<text x="296" y="186" fill="#49e1b0" font-size="24" font-weight="400" text-anchor="end">↗</text>
+<text x="18" y="217" fill="#d3e0eb" font-size="18" font-weight="400" text-anchor="start">Compare jogadores e explore</text>
+<text x="18" y="241" fill="#d3e0eb" font-size="18" font-weight="400" text-anchor="start">mapas de partidas da Copa</text>
+<text x="18" y="265" fill="#d3e0eb" font-size="18" font-weight="400" text-anchor="start">do Mundo de 2022.</text>
+</svg>

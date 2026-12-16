@@ -109,9 +109,10 @@ label(563,141,"linguagens",13,muted,"middle")
 for i,name in enumerate("Seg Ter Qua Qui Sex Sáb Dom".split()):
     x = 44+60*i
     height = 111*weekdays[i]/max(1,max(weekdays.values()))
+    bar_color = "#369df6" if i < 5 else "#36cf90"
     start = .02 + i * .024
     times = f"0;{start};{start + .18};.94;1"
-    add(f'<rect x="{x-18}" y="{399-height}" width="36" height="{height}" rx="3" fill="url(#area)" stroke="{blue}">')
+    add(f'<rect x="{x-18}" y="{399-height}" width="36" height="{height}" rx="3" fill="{bar_color}">')
     for attribute, low, high in [("y",399,399-height), ("height",0,height)]:
         add(f'<animate attributeName="{attribute}" values="{low};{low};{high};{high};{low}" keyTimes="{times}" dur="9s" repeatCount="indefinite"/>')
     add("</rect>")
@@ -147,5 +148,5 @@ label(460,741,"Código de repositórios públicos próprios · Sequências dos �
 add("</svg>")
 result = "\n".join(parts)
 ElementTree.fromstring(result)
-Path("assets/dashboard.svg").write_text(result,encoding="utf8")
+Path("assets/activity.svg").write_text(result,encoding="utf8")
 

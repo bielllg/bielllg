@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="292" viewBox="0 0 320 292" font-family="Arial,sans-serif">
+<rect width="320" height="292" rx="10" fill="#0a111b"/>
+<defs><clipPath id="top"><rect width="320" height="136" rx="10"/></clipPath></defs>
+<g clip-path="url(#top)">
+<defs>
+<linearGradient id="bank" x2="1" y2="1"><stop stop-color="#31bbfc"/><stop offset=".6" stop-color="#1257bf"/><stop offset="1" stop-color="#182366"/></linearGradient>
+<linearGradient id="ring" x2="1" y2="1"><stop stop-color="#51eac5"/><stop offset="1" stop-color="#20b5ff"/></linearGradient>
+</defs>
+<rect width="320" height="136" fill="#0a223d"/>
+<g transform="rotate(-13 80 70)">
+<rect x="-6" y="16" width="143" height="85" rx="10" fill="#061126" stroke="#365c80"/>
+<path d="M-6 39h143" stroke="#243847" stroke-width="13"/>
+<rect x="15" y="34" width="143" height="86" rx="10" fill="url(#bank)" stroke="#75ceff"/>
+<path d="M32 119Q115 102 155 40M40 119Q119 102 155 46M48 119Q123 102 155 52M56 119Q127 102 155 58M64 119Q131 102 155 64" fill="none" stroke="#88e5ff" opacity=".35"/>
+<text x="27" y="54" font-size="12" fill="white" font-weight="700">Órbita Pay</text>
+<rect x="28" y="64" width="23" height="16" rx="4" fill="#ffdc88"/>
+<path d="M28 72h23M35 64v16M44 64v16" stroke="#9a712e"/>
+<text x="27" y="104" font-size="17" font-weight="700" fill="white">R$ 810,00</text>
+<circle cx="126" cy="98" r="10" fill="#defaff"/><circle cx="137" cy="98" r="10" fill="#44dddc" opacity=".8"/>
+</g>
+<circle cx="243" cy="68" r="50" fill="#06182c" stroke="#1d4564" stroke-width="10"/>
+<circle cx="243" cy="68" r="50" fill="none" stroke="url(#ring)" stroke-width="10" stroke-linecap="round" transform="rotate(-90 243 68)" stroke-dasharray="235.62 314.16">
+<animate attributeName="stroke-dasharray" values="0 314.16;235.62 314.16;235.62 314.16;0 314.16" keyTimes="0;.42;.88;1" dur="6s" repeatCount="indefinite"/>
+</circle>
+<text x="243" y="71" text-anchor="middle" fill="white" font-size="28" font-weight="700">75%</text>
+<text x="243" y="88" text-anchor="middle" fill="#8bdcff" font-size="11">6 de 8</text>
+</g><rect x="1" y="1" width="318" height="290" rx="10" fill="none" stroke="#354250"/>
+<text x="18" y="158" fill="#42c5ff" font-size="13" font-weight="700" text-anchor="start">PAGAMENTOS</text>
+<text x="18" y="187" fill="#f1f7ff" font-size="23" font-weight="700" text-anchor="start">DataWork · Órbita Pay</text>
+<text x="296" y="186" fill="#42c5ff" font-size="24" font-weight="400" text-anchor="end">↗</text>
+<text x="18" y="217" fill="#d3e0eb" font-size="18" font-weight="400" text-anchor="start">Calculei a taxa de aprovação</text>
+<text x="18" y="241" fill="#d3e0eb" font-size="18" font-weight="400" text-anchor="start">de pagamentos simulados</text>
+<text x="18" y="265" fill="#d3e0eb" font-size="18" font-weight="400" text-anchor="start">e o total aprovado no Excel.</text>
+</svg>
