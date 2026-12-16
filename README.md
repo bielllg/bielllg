@@ -6,19 +6,19 @@
 <a href="https://github.com/bielllg/urbanflow"><img width="32%" src="assets/transito.svg" alt="UrbanFlow — mobilidade urbana de Belo Horizonte, trânsito e ônibus em tempo real."></a>
 <a href="https://github.com/bielllg/scoutvision"><img width="32%" src="assets/passes.svg" alt="Campo 90 — comparação de jogadores e mapas da Copa do Mundo de 2022."></a>
 
-<p><img width="32%" src="assets/construcao-1.svg" alt="Projeto em construção"> <img width="32%" src="assets/construcao-2.svg" alt="Projeto em construção"> <img width="32%" src="assets/construcao-3.svg" alt="Projeto em construção"></p>
+<p><img width="32%" src="assets/obra-1.svg" alt="Projeto em construção"> <img width="32%" src="assets/obra-2.svg" alt="Projeto em construção"> <img width="32%" src="assets/obra-3.svg" alt="Projeto em construção"></p>
 
 [Ver todos os repositórios →](https://github.com/bielllg?tab=repositories)
 
 ## GitHub Analytics
 
-![Evolução mensal, linguagens, radar ilustrativo e cursos do Google na Coursera e da Udemy.](assets/analytics-cursos.svg)
+![Evolução mensal, dedicação por linguagem, prioridades de ferramentas e cursos do Google na Coursera e da Udemy.](assets/analytics-estudos.svg)
 
 ![Projetos — 122 ideias por área e categoria. Análise de Dados 38, BI 17, Ciência de Dados 26, Machine Learning 23, IA 12 e MLOps 6.](assets/projetos-por-area.svg)
 
 ## Tecnologias e ferramentas de estudo
 
-![Excel, Power BI, MySQL, PostgreSQL, Python, Pandas, NumPy, Jupyter, Matplotlib, Scikit-learn, Git e Docker](assets/logos.svg)
+![Power BI, Claude, SQL, Pandas, Excel, GitHub, NumPy, Python, DAX, ChatGPT, Power Query, Estatística, Scikit-learn](assets/estudos.svg)
 
 ## Jornada em dados
 

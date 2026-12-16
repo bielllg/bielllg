@@ -14,18 +14,9 @@ query = """query {
   contributionsCollection {
    contributionCalendar { weeks { contributionDays {date contributionCount} } }
   }
-  repositories(first:100,privacy:PUBLIC,ownerAffiliations:OWNER,isFork:false,orderBy:{field:PUSHED_AT,direction:DESC}){
-   totalCount nodes { languages(first:50,orderBy:{field:SIZE,direction:DESC}){edges{size node{name}}} }
-  }
  }
 }"""
 user = api("graphql", "-f", "query=" + query)["data"]["user"]
-repos = user["repositories"]
-languages = Counter()
-for repo in repos["nodes"]:
-    for edge in repo["languages"]["edges"]:
-        languages[edge["node"]["name"]] += edge["size"]
-
 calendar = user["contributionsCollection"]["contributionCalendar"]
 months = Counter()
 for week in calendar["weeks"]:
@@ -45,7 +36,7 @@ def label(x,y,value,size=15,color="#eef5ff",anchor="start",weight=400):
 blue = "#27aeff"
 muted = "#afc4da"
 add('<defs><linearGradient id="area" x2="0" y2="1"><stop stop-color="#128afa" stop-opacity=".65"/><stop offset="1" stop-color="#128afa" stop-opacity=".03"/></linearGradient></defs>')
-for x,y,title in [(1,1,"Evolução das contribuições"),(467,1,"Linguagens por volume de código")]:
+for x,y,title in [(1,1,"Evolução das contribuições"),(467,1,"Dedicação por linguagem")]:
     box(x,y,452,212)
     label(x+17,y+29,title,18,weight=700)
 
@@ -70,44 +61,49 @@ for x,y in points:
 
 add("</g>")
 offset = 0
-groups = languages.most_common(4)
-groups.append(("Outras",sum(languages.values())-sum(n for _,n in groups)))
-for i,(name,n) in enumerate(groups):
-    ratio = n/sum(languages.values())
-    color = ["#238fff","#ffce4b","#ff794e","#9776fa","#71869d"][i]
+languages = [
+    ("SQL", 40, "#238fff"),
+    ("Python", 30, "#ffce4b"),
+    ("DAX", 10, "#ff794e"),
+    ("JavaScript", 10, "#9776fa"),
+    ("M (Power Query)", 7, "#2ad7ac"),
+    ("R", 3, "#f478a8"),
+]
+assert sum(percent for _,percent,_ in languages) == 100
+for i,(name,percent,color) in enumerate(languages):
+    ratio = percent / 100
     length = 2*pi*63
     start = .02 + .32 * offset / length
     finish = start + .32 * ratio
-    if not n:
-        continue
     add(f'<circle cx="563" cy="122" r="63" fill="none" stroke="{color}" stroke-width="17" stroke-dasharray="{ratio*length} {length}" stroke-dashoffset="{-offset}" transform="rotate(-90 563 122)">')
     empty = f"0 {length}"
     full = f"{ratio*length} {length}"
     add(f'<animate attributeName="stroke-dasharray" values="{empty};{empty};{full};{full};{empty}" keyTimes="0;{start};{finish};.94;1" dur="9s" repeatCount="indefinite"/></circle>')
     offset += ratio*length
-    box(660,55+i*29,13,13,color,"none",7)
-    label(682,67+i*29,name,14)
-    label(901,67+i*29,f"{ratio:.1%}".replace(".",","),14,anchor="end")
+    box(660,48+i*25,13,13,color,"none",7)
+    label(682,60+i*25,name,14)
+    label(901,60+i*25,f"{percent}%",14,anchor="end")
 label(563,121,len(languages),26,anchor="middle",weight=700)
 label(563,141,"linguagens",13,muted,"middle")
 
-# Radar ilustrativo com os ícones locais usados no perfil.
-box(1,226,452,360)
-label(18,256,"Radar de ferramentas",18,weight=700)
-tools = [
-    ("Excel", 0, .86, 198, 280),
-    ("Jupyter", 7, .65, 335, 341),
-    ("Git", 10, .83, 335, 465),
-    ("Power BI", 1, .78, 182, 527),
-    ("PostgreSQL", 3, .62, 13, 465),
-    ("Docker", 11, .47, 41, 341),
-]
-icons = [line for line in Path("assets/logos.svg").read_text(encoding="utf8").splitlines()
-         if line.startswith("<svg x=")]
+def logo(name, x, y, size):
+    source = Path(f"assets/{name}.svg").read_text(encoding="utf8")
+    content = source[source.index("viewBox="):]
+    add(f'<svg x="{x}" y="{y}" width="{size}" height="{size}" {content}')
 
+box(1,226,452,360)
+label(18,256,"Prioridade por ferramenta",18,weight=700)
+tools = [
+    ("Excel", 100, 194, 278),
+    ("Power BI", 95, 326, 343),
+    ("PostgreSQL", 90, 326, 456),
+    ("Power Query", 80, 172, 539),
+    ("Jupyter Notebook", 65, 14, 480),
+    ("Git", 50, 51, 343),
+]
 def vertex(index, fraction):
     angle = index * pi / 3
-    return round(227 + 108*fraction*sin(angle), 2), round(403 - 108*fraction*cos(angle), 2)
+    return round(227 + 96*fraction*sin(angle), 2), round(403 - 96*fraction*cos(angle), 2)
 
 def polygon(values):
     return " ".join(f"{x},{y}" for x,y in (vertex(i,v) for i,v in enumerate(values)))
@@ -115,26 +111,22 @@ def polygon(values):
 for level in range(1,6):
     ring = polygon([level / 5] * 6)
     add(f'<polygon points="{ring}" fill="none" stroke="#38516d"/>')
-for i,(name,icon,score,x,y) in enumerate(tools):
+for i,(name,priority,x,y) in enumerate(tools):
     vx,vy = vertex(i,1)
     add(f'<path d="M227 403L{vx} {vy}" stroke="#57708d"/>')
-    add(f'<svg x="{x}" y="{y-18}" width="23" height="23" viewBox="'+icons[icon].split('viewBox="',1)[1])
-    label(x+28,y,name,14,weight=700)
-shape = polygon([tool[2] for tool in tools])
+    logo(name.lower().replace(" ","-"),x,y-17,21)
+    label(x+26,y,name,13,weight=700)
+    label(x+26,y+19,f"{priority}%",15,"#36f5da",weight=700)
+shape = polygon([tool[1]/100 for tool in tools])
 add('<g transform="translate(227 403)"><g>')
 add('<animateTransform attributeName="transform" type="scale" values=".05;1;1;.05" keyTimes="0;.3;.94;1" dur="9s" repeatCount="indefinite"/>')
 add('<g transform="translate(-227 -403)">')
 add(f'<polygon points="{shape}" fill="#00d6b3" fill-opacity=".28" stroke="#1bead0" stroke-width="3"/>')
 for i,tool in enumerate(tools):
-    x,y = vertex(i,tool[2])
+    x,y = vertex(i,tool[1]/100)
     add(f'<circle cx="{x}" cy="{y}" r="5" fill="#36f5da"/>')
 add('</g></g></g>')
-label(227,565,"Valores ilustrativos",14,muted,"middle")
 
-def logo(name, x, y, size):
-    source = Path(f"assets/{name}.svg").read_text(encoding="utf8")
-    content = source[source.index("viewBox="):]
-    add(f'<svg x="{x}" y="{y}" width="{size}" height="{size}" {content}')
 
 box(467,226,452,360)
 label(485,256,"Cursos e certificações",18,weight=700)
@@ -171,5 +163,6 @@ for index, (title, provider) in enumerate(courses):
 add("</svg>")
 result = "\n".join(parts)
 ElementTree.fromstring(result)
-Path("assets/analytics-cursos.svg").write_text(result,encoding="utf8")
+Path("assets/analytics-estudos.svg").write_text(result,encoding="utf8")
+
 
