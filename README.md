@@ -12,9 +12,9 @@
 
 ## GitHub Analytics
 
-![Evolução mensal, dedicação por linguagem, nível de uso das ferramentas e cursos do Google na Coursera e da Udemy.](assets/analytics-uso.svg)
+![Contribuições mensais com metas de 10, 11 e 12 para julho, agosto e setembro de 2026, dedicação por linguagem, nível de uso das ferramentas e cursos do Google na Coursera e da Udemy.](assets/analytics-mensal.svg)
 
-![Projetos — 122 ideias por área e categoria. Análise de Dados 38, BI 17, Ciência de Dados 26, Machine Learning 23, IA 12 e MLOps 6.](assets/projetos-por-area.svg)
+![Ideias e estudos — 122 ideias por área e categoria. Análise de Dados 38, BI 17, Ciência de Dados 26, Machine Learning 23, IA 12 e MLOps 6.](assets/ideias-estudos.svg)
 
 ## Tecnologias e ferramentas de estudo
 

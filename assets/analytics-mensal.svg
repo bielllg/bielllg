@@ -29,20 +29,31 @@
 <clipPath id="reveal"><rect x="42" y="42" width="390" height="140">
 <animate attributeName="width" values="0;390;390;0" keyTimes="0;.34;.94;1" dur="9s" repeatCount="indefinite"/>
 </rect></clipPath><g clip-path="url(#reveal)">
-<polygon points="49,172 49,131.4 83,156.1 117,134.9 151,52.0 185,157.9 219,142.0 253,172.0 287,172.0 321,172.0 355,140.2 389,140.2 423,120.8 423,172" fill="url(#area)"/><polyline points="49,131.4 83,156.1 117,134.9 151,52.0 185,157.9 219,142.0 253,172.0 287,172.0 321,172.0 355,140.2 389,140.2 423,120.8" fill="none" stroke="#27aeff" stroke-width="3"/>
+<polygon points="49,172 49,131.4 83,156.1 117,134.9 151,52.0 185,156.1 219,143.8 253,172.0 287,172.0 321,170.2 355,142.0 389,140.2 423,120.8 423,172" fill="url(#area)"/><polyline points="49,131.4 83,156.1 117,134.9 151,52.0 185,156.1 219,143.8 253,172.0 287,172.0 321,170.2 355,142.0 389,140.2 423,120.8" fill="none" stroke="#27aeff" stroke-width="3"/>
 <circle cx="49" cy="131.41176470588235" r="4" fill="white" stroke="#27aeff" stroke-width="2"/>
 <circle cx="83" cy="156.11764705882354" r="4" fill="white" stroke="#27aeff" stroke-width="2"/>
 <circle cx="117" cy="134.94117647058823" r="4" fill="white" stroke="#27aeff" stroke-width="2"/>
 <circle cx="151" cy="52.0" r="4" fill="white" stroke="#27aeff" stroke-width="2"/>
-<circle cx="185" cy="157.88235294117646" r="4" fill="white" stroke="#27aeff" stroke-width="2"/>
-<circle cx="219" cy="142.0" r="4" fill="white" stroke="#27aeff" stroke-width="2"/>
+<circle cx="185" cy="156.11764705882354" r="4" fill="white" stroke="#27aeff" stroke-width="2"/>
+<circle cx="219" cy="143.76470588235293" r="4" fill="white" stroke="#27aeff" stroke-width="2"/>
 <circle cx="253" cy="172.0" r="4" fill="white" stroke="#27aeff" stroke-width="2"/>
 <circle cx="287" cy="172.0" r="4" fill="white" stroke="#27aeff" stroke-width="2"/>
-<circle cx="321" cy="172.0" r="4" fill="white" stroke="#27aeff" stroke-width="2"/>
-<circle cx="355" cy="140.23529411764707" r="4" fill="white" stroke="#27aeff" stroke-width="2"/>
+<circle cx="321" cy="170.23529411764707" r="4" fill="white" stroke="#27aeff" stroke-width="2"/>
+<circle cx="355" cy="142.0" r="4" fill="white" stroke="#27aeff" stroke-width="2"/>
 <circle cx="389" cy="140.23529411764707" r="4" fill="white" stroke="#27aeff" stroke-width="2"/>
 <circle cx="423" cy="120.8235294117647" r="4" fill="white" stroke="#27aeff" stroke-width="2"/>
+<polyline points="253,154.4 287,152.6 321,150.8" stroke="#42e3aa" stroke-width="2" stroke-dasharray="4 3" fill="none"/>
+<circle cx="253" cy="154.35294117647058" r="3" fill="#42e3aa"/>
+<text x="253" y="146.35294117647058" font-size="13" fill="#42e3aa" text-anchor="middle" font-weight="700">10</text>
+<circle cx="287" cy="152.58823529411765" r="3" fill="#42e3aa"/>
+<text x="287" y="144.58823529411765" font-size="13" fill="#42e3aa" text-anchor="middle" font-weight="700">11</text>
+<circle cx="321" cy="150.8235294117647" r="3" fill="#42e3aa"/>
+<text x="321" y="142.8235294117647" font-size="13" fill="#42e3aa" text-anchor="middle" font-weight="700">12</text>
 </g>
+<path d="M302 25h18" stroke="#27aeff" stroke-width="2"/>
+<text x="325" y="30" font-size="13" fill="#eef5ff" text-anchor="start" font-weight="400">Real</text>
+<path d="M364 25h18" stroke="#42e3aa" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="387" y="30" font-size="13" fill="#eef5ff" text-anchor="start" font-weight="400">Meta</text>
 <circle cx="563" cy="122" r="63" fill="none" stroke="#238fff" stroke-width="17" stroke-dasharray="158.3362697409256 395.84067435231395" stroke-dashoffset="0" transform="rotate(-90 563 122)">
 <animate attributeName="stroke-dasharray" values="0 395.84067435231395;0 395.84067435231395;158.3362697409256 395.84067435231395;158.3362697409256 395.84067435231395;0 395.84067435231395" keyTimes="0;0.02;0.148;.94;1" dur="9s" repeatCount="indefinite"/></circle>
 <rect x="660" y="48" width="13" height="13" rx="7" fill="#238fff" stroke="none"/>
