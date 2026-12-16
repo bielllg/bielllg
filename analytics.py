@@ -41,7 +41,7 @@ for x,y,title in [(1,1,"Evolução das contribuições"),(467,1,"Dedicação por
     label(x+17,y+29,title,18,weight=700)
 
 series = list(months.items())[-12:]
-targets = {"2026-07": 10, "2026-08": 11, "2026-09": 12}
+illustrative = {"2026-07": 10, "2026-08": 11, "2026-09": 12}
 peak = max(16, ((max(months.values())+3)//4)*4)
 points = []
 for i in range(5):
@@ -49,6 +49,7 @@ for i in range(5):
     box(46,y,385,1,"#233040","none",0)
     label(38,y+5,i*peak//4,13,muted,"end")
 for i,(month,n) in enumerate(series):
+    n = illustrative.get(month, n)
     x = 49+i*34
     points.append((x,172-120*n/peak))
     label(x,195,"Jan Fev Mar Abr Mai Jun Jul Ago Set Out Nov Dez".split()[int(month[-2:])-1],13,muted,"middle")
@@ -60,24 +61,9 @@ add(f'<polygon points="49,172 {line} 423,172" fill="url(#area)"/><polyline point
 for x,y in points:
     add(f'<circle cx="{x}" cy="{y}" r="4" fill="white" stroke="{blue}" stroke-width="2"/>')
 
-target_points = []
-for (month, _), (x, _) in zip(series, points):
-    if month in targets:
-        goal = targets[month]
-        target_points.append((x, 172 - 120 * goal / peak, goal))
-if target_points:
-    green = "#42e3aa"
-    path = " ".join(f"{x},{y:.1f}" for x,y,_ in target_points)
-    add(f'<polyline points="{path}" stroke="{green}" stroke-width="2" stroke-dasharray="4 3" fill="none"/>')
-    for x,y,goal in target_points:
-        add(f'<circle cx="{x}" cy="{y}" r="3" fill="{green}"/>')
-        label(x,y-8,goal,13,green,"middle",700)
 add("</g>")
-if target_points:
-    add('<path d="M302 25h18" stroke="#27aeff" stroke-width="2"/>')
-    label(325,30,"Real",13)
-    add('<path d="M364 25h18" stroke="#42e3aa" stroke-width="2" stroke-dasharray="4 3"/>')
-    label(387,30,"Meta",13)
+if any(month in illustrative for month, _ in series):
+    label(436,207,"Jul–Set de 2026 · valores ilustrativos",11,muted,"end")
 offset = 0
 languages = [
     ("SQL", 40, "#238fff"),
@@ -182,4 +168,4 @@ for index, (title, provider) in enumerate(courses):
 add("</svg>")
 result = "\n".join(parts)
 ElementTree.fromstring(result)
-Path("assets/analytics-mensal.svg").write_text(result,encoding="utf8")
+Path("assets/analytics-evolucao.svg").write_text(result,encoding="utf8")
