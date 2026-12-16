@@ -1,4 +1,4 @@
-![Gabriel — Análise e Ciência de Dados. Estudo BI, SQL e Python.](assets/gabriel.svg)
+![Gabriel — Análise e Ciência de Dados. Estudo BI, SQL e Python.](assets/gabriel-loop.svg)
 
 ## Principais projetos
 
